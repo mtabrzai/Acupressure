@@ -6,11 +6,11 @@ A complete, safety-first acupressure home course in a single HTML file.
 
 ## What's inside
 - **Foundations** — what acupressure is, honestly framed against modern evidence
-- **Meridian map** — the 14 channels as a learnable story, with a drawing
+- **Meridian map** — the 14 channels as a learnable story
 - **Technique** — cun measurement, the 5 pressing methods, the De Qi sensation, session structure
-- **Point atlas** — 24 core points + extras, each with a drawing and location instructions
+- **Point atlas** — 24 core points + extras with detailed location instructions
 - **Diagnosis framework** — the 10 screening questions, red-flag referral list, pattern-matching table
-- **21 treatment plans** — headache to stomach pain, cramps, BP, diabetes, CKD, lungs, infection, fever, body ache, children's growth & brain development, memory, weight, elders, heart health, arterial disease
+- **25 treatment plans** — headache to stomach pain, cramps, BP, diabetes, CKD, lungs, infection, fever, body ache, children's growth & brain development, memory, weight loss, food-craving control, elders, heart health, arterial disease, shoulder pain, diastasis recti (postpartum core), osteoporosis
 - **Lifestyle module** — food, movement, sleep, stress
 - **30-day starter plan, session log, quick symptom→point chart, emergency card**
 - **Evidence & sources module** — every claim labelled, key claims verified against published reviews (Cochrane, PMC)

@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learn Acupressure Step by Step — A Complete, Safety-First Home Course</title>
+<meta name="description" content="A complete beginner-to-practitioner acupressure course: foundations, point atlas, diagnosis questions, treatment plans and lifestyle support. Safety-first, evidence-labelled.">
+<style>
+:root{
+  --ink:#1d2530; --muted:#5b6675; --paper:#f6f4ef; --card:#ffffff; --line:#e4e0d6;
+  --accent:#8a3324; --accent-soft:#f3e3df; --green:#2e7d4f; --green-soft:#e4f2e9;
+  --amber:#9a6b0a; --amber-soft:#faf0d8; --red:#b3261e; --red-soft:#fbe5e3;
+  --blue:#1f5f8b; --blue-soft:#e3eef6; --violet:#5b4b8a; --violet-soft:#ece7f6;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--paper);line-height:1.65;font-size:17px}
+h1,h2,h3,h4{font-family:Verdana,Arial,sans-serif;line-height:1.25}
+h1{font-size:2rem;margin:.2em 0} h2{font-size:1.45rem;margin:1.8em 0 .5em;border-bottom:3px double var(--line);padding-bottom:.25em}
+h3{font-size:1.12rem;margin:1.4em 0 .4em;color:var(--accent)} h4{font-size:1rem;margin:1.1em 0 .3em}
+p{margin:.5em 0}
+a{color:var(--blue)}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px}
+header.site{background:linear-gradient(135deg,#243b53,#102a43);color:#fff;padding:38px 0 26px}
+header.site p.sub{color:#bcd3e8;font-style:italic;margin:.3em 0 0}
+.badge{display:inline-block;font-family:Verdana,sans-serif;font-size:.68rem;font-weight:bold;letter-spacing:.04em;padding:.18em .55em;border-radius:999px;vertical-align:middle}
+.ev-good{background:var(--green-soft);color:var(--green);border:1px solid var(--green)}
+.ev-mod{background:var(--blue-soft);color:var(--blue);border:1px solid var(--blue)}
+.ev-low{background:var(--amber-soft);color:var(--amber);border:1px solid var(--amber)}
+.ev-trad{background:var(--violet-soft);color:var(--violet);border:1px solid var(--violet)}
+.ev-risk{background:var(--red-soft);color:var(--red);border:1px solid var(--red)}
+nav.top{position:sticky;top:0;z-index:50;background:#102a43;padding:8px 0;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+nav.top .wrap{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:center}
+nav.top a{color:#cfe3f5;text-decoration:none;font-family:Verdana,sans-serif;font-size:.74rem;padding:3px 6px;border-radius:4px}
+nav.top a:hover{background:#1c4a75;color:#fff}
+nav.top .printbtn{margin-left:auto;background:var(--accent);color:#fff;border:0;border-radius:6px;font-family:Verdana,sans-serif;font-size:.72rem;padding:5px 11px;cursor:pointer}
+main{padding:10px 0 60px}
+section{scroll-margin-top:70px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:16px 0;box-shadow:0 1px 4px rgba(29,37,48,.06)}
+.card.tint-green{border-top:5px solid var(--green)}
+.card.tint-red{border-top:5px solid var(--red)}
+.card.tint-blue{border-top:5px solid var(--blue)}
+.card.tint-amber{border-top:5px solid var(--amber)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+table{border-collapse:collapse;width:100%;margin:.8em 0;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#efece4;font-family:Verdana,sans-serif;font-size:.78rem}
+tr:nth-child(even) td{background:#faf9f5}
+.pt{display:inline-block;background:var(--accent-soft);color:var(--accent);font-family:Verdana,sans-serif;font-weight:bold;font-size:.78rem;padding:1px 7px;border-radius:5px;white-space:nowrap}
+.callout{border-radius:10px;padding:13px 16px;margin:12px 0;font-size:.95rem}
+.callout .ttl{font-family:Verdana,sans-serif;font-weight:bold;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;display:block;margin-bottom:4px}
+.c-warn{background:var(--red-soft);border-left:5px solid var(--red)}
+.c-safe{background:var(--green-soft);border-left:5px solid var(--green)}
+.c-note{background:var(--blue-soft);border-left:5px solid var(--blue)}
+.c-trad{background:var(--violet-soft);border-left:5px solid var(--violet)}
+details.plan{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:14px 0;box-shadow:0 1px 4px rgba(29,37,48,.06)}
+details.plan>summary{cursor:pointer;padding:14px 18px;font-family:Verdana,sans-serif;font-weight:bold;font-size:.95rem;list-style:none;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+details.plan>summary::before{content:"▸";color:var(--accent);font-size:1.1rem;transition:transform .2s}
+details.plan[open]>summary::before{transform:rotate(90deg)}
+details.plan>summary:hover{background:#faf8f3}
+details.plan .body{padding:4px 20px 18px;border-top:1px dashed var(--line)}
+.steps{counter-reset:st;list-style:none;padding-left:0}
+.steps li{counter-increment:st;position:relative;padding-left:44px;margin:.6em 0}
+.steps li::before{content:counter(st);position:absolute;left:0;top:2px;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;font-family:Verdana,sans-serif;font-size:.85rem;display:flex;align-items:center;justify-content:center}
+.checklist{list-style:none;padding-left:0}
+.checklist li{padding-left:26px;position:relative;margin:.35em 0}
+.checklist li::before{content:"☑";position:absolute;left:0;color:var(--green)}
+.fl{list-style:none;padding-left:0}
+.fl li{padding-left:24px;position:relative;margin:.35em 0}
+.fl li::before{content:"⚑";position:absolute;left:0;color:var(--red)}
+.dodont{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:700px){.dodont{grid-template-columns:1fr}}
+.progress{font-family:Verdana,sans-serif;font-size:.75rem;color:var(--muted)}
+label.prog{display:block;margin:.3em 0;font-family:Verdana,sans-serif;font-size:.85rem;cursor:pointer}
+input[type=checkbox]{transform:scale(1.15);margin-right:8px;accent-color:var(--accent)}
+footer{background:#102a43;color:#9db8d2;padding:26px 0;font-size:.85rem;font-family:Verdana,sans-serif}
+.tag{font-family:Verdana,sans-serif;font-size:.7rem;background:#efece4;border:1px solid var(--line);border-radius:5px;padding:1px 7px;color:var(--muted)}
+.meridian{font-family:Verdana,sans-serif;font-size:.8rem;padding:6px 9px;border-radius:7px;margin:4px 0}
+@media print{nav.top,.printbtn{display:none}details.plan{break-inside:avoid}details.plan:not([open])>.body{display:block}details.plan>summary::before{content:""}}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <h1>✋ Learn Acupressure, Step by Step</h1>
+    <p class="sub">A complete home course — foundations → point atlas → diagnosis questions → treatment plans → lifestyle change. Safety first, evidence labelled.</p>
+    <p class="progress">Your progress: <span id="progcount">0</span> of <span id="progtotal">0</span> lessons checked · saved in this browser</p>
+  </div>
+</header>
+
+<nav class="top">
+  <div class="wrap">
+    <a href="#start">Start</a>
+    <a href="#module1">1 Foundations</a>
+    <a href="#module2">2 Meridians</a>
+    <a href="#module3">3 Technique</a>
+    <a href="#module4">4 Point Atlas</a>
+    <a href="#module5">5 Diagnosis</a>
+    <a href="#module6">6 Treatment Plans</a>
+    <a href="#module7">7 Lifestyle</a>
+    <a href="#module8">8 Plans &amp; Charts</a>
+    <a href="#evidence">9 Evidence</a>
+    <button class="printbtn" onclick="window.print()">🖨 Print / Save PDF</button>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ================= START ================= -->
+<section id="start">
+<div class="card tint-red">
+  <h2 style="margin-top:0;border:0">⚠ Read this before you touch anyone</h2>
+  <p><strong>Acupressure is a complementary self-care skill, not a medical system that replaces doctors.</strong> Pressing points can help with symptoms — nausea, tension pain, stress, sleep, digestion comfort — and reviews of trials support it best for <em>nausea</em> (the P6 point, studied in Cochrane reviews) and several <em>pain and stress</em> outcomes. For chronic diseases — diabetes, kidney disease, high blood pressure, heart and artery disease — acupressure is only a <em>support</em> that sits on top of proper medical care. It never replaces medication, insulin, dialysis, or a cardiologist.</p>
+  <p><strong>Never use acupressure as the treatment for:</strong> chest pain, suspected stroke, severe bleeding, broken bones, severe abdominal pain, high fever in an infant, breathing difficulty, or any diagnosed condition where your doctor has prescribed treatment. In those situations, call emergency services.</p>
+  <p><strong>How the evidence badges work in this course</strong> — every plan is labelled honestly:</p>
+  <p>
+    <span class="badge ev-good">GREEN · GOOD EVIDENCE</span> supported by systematic reviews / multiple trials<br>
+    <span class="badge ev-mod">BLUE · MODEST EVIDENCE</span> positive trials but mixed or small<br>
+    <span class="badge ev-low">AMBER · PRELIMINARY</span> early research only — may help comfort, unproven for the disease<br>
+    <span class="badge ev-trad">VIOLET · TRADITIONAL USE</span> long history in Chinese medicine, little or no clinical testing<br>
+    <span class="badge ev-risk">RED · MEDICAL CARE REQUIRED</span> acupressure is support only; a doctor must lead
+  </p>
+  <div class="callout c-warn"><span class="ttl">Hard safety rules</span>
+    <ul class="fl">
+      <li><strong>Pregnancy:</strong> never press LI4, SP6, BL60, BL67, GB21, lower-abdomen or sacral points before 37 weeks — these are the classically "forbidden" points.</li>
+      <li><strong>Blood thinners or bleeding disorders:</strong> light pressure only, no deep work; expect easy bruising.</li>
+      <li>Never press over wounds, rashes, burns, varicose veins, tumours, fractures, or immediately after surgery.</li>
+      <li>Never press with nails or bone-hard knuckles; stop at real pain.</li>
+      <li>Children: light, playful pressure for 30–60 seconds only. Elderly and diabetics: lighter still, check skin.</li>
+      <li>Skip pressure for 1 hour after heavy meals, and when very tired, dizzy, or after alcohol.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="card tint-green">
+  <h2 style="margin-top:0">How to use this course (the simple learning method)</h2>
+  <p>This course is built as a ladder — each step is small, and every step is used again later. Don't memorise; <strong>practise 10 minutes a day</strong>.</p>
+  <ol class="steps">
+    <li><strong>Module 1 – The idea:</strong> what acupressure is, in one page. Understand it before touching points.</li>
+    <li><strong>Module 2 – The map:</strong> the 14 meridians as a story, not a wall of names.</li>
+    <li><strong>Module 3 – The hands:</strong> how to measure ("cun"), how to press, what the right sensation feels like. This is 80% of the skill.</li>
+    <li><strong>Module 4 – The atlas:</strong> learn <em>only 24 core points</em> first (marked ⭐). Every treatment plan uses these.</li>
+    <li><strong>Module 5 – The questions:</strong> the diagnosis interview — how to find out what actually needs treating, and how to spot red flags.</li>
+    <li><strong>Module 6 – The plans:</strong> ready-made treatment plans from small complaints to serious conditions, each with questions → points → routine → lifestyle → escalation.</li>
+    <li><strong>Module 7 – The life around it:</strong> food, sleep, movement, stress — where most of the real healing happens.</li>
+    <li><strong>Module 8 – 30-day starter plans, session log, quick charts.</strong></li>
+  </ol>
+  <p class="progress">Tick lessons as you complete them — progress is saved:</p>
+  <div id="progbox">
+  <label class="prog"><input type="checkbox" data-lesson>Module 1 — Foundations read</label>
+  <label class="prog"><input type="checkbox" data-lesson>Module 2 — Meridian map understood</label>
+  <label class="prog"><input type="checkbox" data-lesson>Module 3 — Pressed 5 points with correct sensation</label>
+  <label class="prog"><input type="checkbox" data-lesson>Module 4 — 24 core points located on my own body</label>
+  <label class="prog"><input type="checkbox" data-lesson>Module 5 — Practised the interview questions on a friend/family</label>
+  <label class="prog"><input type="checkbox" data-lesson>Module 6 — Completed one full treatment plan 7 days</label>
+  <label class="prog"><input type="checkbox" data-lesson>Module 7 — Chose 2 lifestyle changes and kept them 2 weeks</label>
+  <label class="prog"><input type="checkbox" data-lesson>Module 8 — Started the 30-day beginner plan</label>
+  </div>
+</div>
+</section>
+
+<!-- ================= MODULE 1 ================= -->
+<section id="module1">
+<h2>Module 1 · Foundations — the whole idea in one page</h2>
+
+<div class="card">
+  <div class="grid2">
+    <div>
+      <h3>What acupressure is</h3>
+      <p>Acupressure is the <strong>finger-pressure version of acupuncture</strong>. Instead of needles, you press the same classical points used in Chinese medicine for over 2,000 years. The practice rests on the idea of <strong>Qi</strong> (life energy) flowing along <strong>meridians</strong> (channels); illness was described as Qi moving too little, too much, or in the wrong direction, and points were selected to rebalance it.</p>
+      <h3>What modern science says</h3>
+      <p>Research offers a down-to-earth explanation: dense networks of nerve endings, small blood vessels and connective tissue sit at these locations. Sustained pressure there appears to influence the <strong>autonomic nervous system</strong> (the brake and accelerator of the body), release <strong>muscle tension and endorphins</strong>, and modulate pain and nausea pathways in the brain. That is why the strongest evidence is for <em>symptoms controlled by nerves and muscles</em> — nausea, pain, stress, sleep — and why claims about "curing" organ disease should always be read with care.</p>
+      <div class="callout c-note"><span class="ttl">The honest summary</span>Acupressure is best understood as <strong>skilled, targeted touch that calms the nervous system and relieves specific symptoms</strong>, with a traditional map telling you where to touch. Use it as a teammate of medicine, never as a substitute.</div>
+    </div>
+    <div>
+      <h3>The 4 ideas that unlock everything</h3>
+      <table>
+        <tr><th>Idea</th><th>Plain meaning</th></tr>
+        <tr><td><strong>Qi</strong> (chee)</td><td>The body's activity and vitality — think blood flow, nerve signalling, warmth, movement.</td></tr>
+        <tr><td><strong>Yin / Yang</strong></td><td>Paired opposites that need balance: rest/activity, cool/warm, inside/outside. Illness = one side dominating.</td></tr>
+        <tr><td><strong>Meridian</strong></td><td>A named pathway connecting surface points to an organ system. 12 organ meridians + 2 central vessels.</td></tr>
+        <tr><td><strong>Point (Xue)</strong></td><td>A specific spot on a meridian where pressure noticeably changes something — usually a small hollow, tender spot, or groove.</td></tr>
+      </table>
+      <h3>The 3 types of point you will use</h3>
+      <ul class="checklist">
+        <li><strong>Local points</strong> — right where the problem is (e.g., ST25 beside the navel for belly pain).</li>
+        <li><strong>Distant points</strong> — far from the problem but on the same meridian (e.g., ST36 on the leg for stomach problems).</li>
+        <li><strong>Master points</strong> — broadly regulating, useful in almost every plan (ST36, LI4, SP6, GV20, PC6).</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ================= MODULE 2 ================= -->
+<section id="module2">
+<h2>Module 2 · The Meridian Map — 14 rivers, learned as a story</h2>
+<div class="card">
+  <p>You do not need to memorise all 361 classical points. You need to understand <strong>which river serves which problem</strong>, then learn a handful of its major towns (points). Follow the story:</p>
+  
+
+  <h3>The story of the rivers (read once, remember forever)</h3>
+  <div class="grid2">
+    <div>
+      <div class="meridian" style="background:var(--blue-soft)"><strong>1. LU Lung</strong> — the breath. Runs from chest down the thumb side of the arm. Use for: cough, cold, chest tightness, skin.</div>
+      <div class="meridian" style="background:var(--amber-soft)"><strong>2. LI Large Intestine</strong> — the eliminator. Runs from index finger up to the nose. Use for: face pain, headache, constipation, fever, immunity.</div>
+      <div class="meridian" style="background:var(--green-soft)"><strong>3. ST Stomach</strong> — the feeder. Longest channel: face → chest → front of belly → whole front of leg → 2nd toe. Use for: digestion, energy, reflux, appetite.</div>
+      <div class="meridian" style="background:var(--violet-soft)"><strong>4. SP Spleen</strong> — the transformer. Big toe inner → inner leg → belly → chest. Use for: digestion, bloating, period problems, energy from food, fluid swelling.</div>
+    </div>
+    <div>
+      <div class="meridian" style="background:var(--red-soft)"><strong>5. HT Heart</strong> + <strong>6. SI Small Intestine</strong> — the ruler and its helper. Heart channel: armpit → little finger. Use for: sleep, palpitations, anxiety.</div>
+      <div class="meridian" style="background:var(--blue-soft)"><strong>7. BL Bladder</strong> — the great back channel. Runs twice down the entire back, then the back of the leg to the little toe. Its points <em>beside the spine</em> reach every organ (BL13 lungs … BL23 kidneys). Use for: back pain, organ support, fever, cold.</div>
+      <div class="meridian" style="background:var(--amber-soft)"><strong>8. KI Kidney</strong> — the root of vitality. Sole of foot → inner leg → chest. Use for: deep fatigue, low back, ears, bones, ageing, night sweats.</div>
+      <div class="meridian" style="background:var(--green-soft)"><strong>9. PC Pericardium</strong> — the heart's bodyguard. Chest → middle finger. Use for: nausea, anxiety, palpitations, chest comfort.</div>
+      <div class="meridian" style="background:var(--violet-soft)"><strong>10. TE Triple Energiser</strong> — the fluid & temperature regulator. Ring finger → temple. Use for: ear problems, neck/shoulder, fever, lymph.</div>
+      <div class="meridian" style="background:#e9f2e9"><strong>11. GB Gallbladder</strong> — the decider. Loops the whole side of head and body. Use for: one-sided headaches, neck/shoulder tension, hip pain, decision stress.</div>
+      <div class="meridian" style="background:#e3eef6"><strong>12. LV Liver</strong> — the smoother of flow. Big toe → inner leg → chest. Use for: stress, irritability, eyes, cramps, blood-pressure support, period pain.</div>
+      <div class="meridian" style="background:var(--accent-soft)"><strong>13. CV Ren</strong> (midline front) + <strong>14. GV Du</strong> (midline back) — the two master rivers meeting in the mouth. CV: digestion, energy centre. GV: spine, brain, fever, wakefulness.</div>
+    </div>
+  </div>
+  <div class="callout c-trad"><span class="ttl">Traditional pairing rule</span>Every organ meridian has a <strong>partner</strong> (Lung↔Large Intestine, Stomach↔Spleen, Heart↔Small Intestine, Kidney↔Bladder, Pericardium↔Triple Energiser, Liver↔Gallbladder). When one river is sluggish, treat points on both partners — that is why so many plans below pair a hand point with a leg point.</div>
+</div>
+</section>
+
+<!-- ================= MODULE 3 ================= -->
+<section id="module3">
+<h2>Module 3 · Technique — how to measure, how to press, how it should feel</h2>
+
+<div class="card">
+  <h3>3.1 The cun — the body's own ruler</h3>
+  <p>Point locations are given in <strong>cun</strong> (pronounced "tsun"). A cun is not centimetres — it is a <strong>proportion of the person's own body</strong>, so the same recipe works on a child and an adult.</p>
+  
+
+  <h3>3.2 The five ways to press</h3>
+  <table>
+    <tr><th>Technique</th><th>How</th><th>Best for</th></tr>
+    <tr><td><strong>Steady press</strong> (Song Fa)</td><td>Thumb pad straight down into the hollow, gradually deeper over 10 seconds, hold, slowly release</td><td>Most points; nausea; anxiety</td></tr>
+    <tr><td><strong>Kneading circle</strong> (Rou Fa)</td><td>Small circles (5–10 mm) without sliding on the skin, 20–30 circles</td><td>Belly points, muscle knots, children</td></tr>
+    <tr><td><strong>Press-and-rub</strong> (Mo Fa)</td><td>Slow palm strokes along a meridian, e.g., up the inner leg</td><td>Warm-up before a session; lymph and circulation</td></tr>
+    <tr><td><strong>Pinch-grasp</strong> (Na Fa)</td><td>Thumb + finger lift a muscle belly (neck, shoulder) and squeeze rhythmically</td><td>Stiff neck, shoulders, headaches</td></tr>
+    <tr><td><strong>Flutter / light tap</strong></td><td>Fingertips tap lightly like rain, 30 seconds per area</td><td>Children, elderly, very sensitive people, scalp for alertness</td></tr>
+  </table>
+
+  <h3>3.3 The right sensation — "De Qi"</h3>
+  <p>The point is working when the person feels <strong> soreness, heaviness, warmth, tingling or a dull ache</strong> that spreads a little around the point — never sharp surface pain. In Chinese teaching this confirming feeling is called <em>De Qi</em> ("obtaining the Qi"). No feeling at all = wrong spot or too light; stabbing pain = too deep or wrong spot.</p>
+  <div class="dodont">
+    <div class="callout c-safe"><span class="ttl">DO</span>
+      <ul class="checklist">
+        <li>Press with the pad of the thumb or middle finger, nail kept short</li>
+        <li>Angle into the small hollow or groove where the point sits</li>
+        <li>Breathe slowly; press on the exhale</li>
+        <li>Start light (2/10 pressure), build to a firm 6/10 over 20 seconds</li>
+        <li>Hold 1–3 minutes per point (children 30–60 seconds)</li>
+        <li>Do both sides of the body</li>
+        <li>Drink water after; rest 10 minutes</li>
+      </ul>
+    </div>
+    <div class="callout c-warn"><span class="ttl">DON'T</span>
+      <ul class="fl">
+        <li>Press with fingernails, elbows or tools with hard edges</li>
+        <li>Press over broken skin, veins, bruises, lumps, or moles that have changed</li>
+        <li>Press hard on the throat, eyes, armpit, groin, or over the spine itself</li>
+        <li>Use the "forbidden" points in pregnancy (LI4, SP6, BL60, BL67, GB21, lower abdomen, sacrum)</li>
+        <li>Continue if the person feels faint — lay them down, raise legs, stop</li>
+        <li>Treat the same point more than ~3 minutes; more is not better</li>
+      </ul>
+    </div>
+  </div>
+  <h3>3.4 The universal session shape (15 minutes)</h3>
+  <ol class="steps">
+    <li><strong>Settle (1 min):</strong> seated or lying, slow breathing, warm hands — rub palms together.</li>
+    <li><strong>Open the system (2 min):</strong> knead <span class="pt">LI4</span> and <span class="pt">LV3</span> both sides (the "Four Gates") — this is the classic circuit-opener for pain and stress.</li>
+    <li><strong>Main points (8–10 min):</strong> the 3–5 points chosen by the treatment plan, 1–3 minutes each, both sides.</li>
+    <li><strong>Close (2 min):</strong> palm strokes down the limbs in the direction of the meridian flow; rest a hand on the belly or chest for 5 slow breaths.</li>
+    <li><strong>Record (1 min):</strong> note in the session log (Module 8) what changed — this is how you learn what works for <em>this</em> body.</li>
+  </ol>
+</div>
+</section>
+
+<!-- ================= MODULE 4 ================= -->
+<section id="module4">
+<h2>Module 4 · Point Atlas — the 24 core points</h2>
+<div class="card tint-green">
+  <p>⭐ = one of the <strong>24 core points</strong>. Learn these first, in the order shown; every plan in Module 6 is built from them. A second table lists situational extras. All points are <strong>mirrored on both sides</strong> unless on the midline.</p>
+</div>
+
+<div class="card">
+<h3>Group A · Hands &amp; arms</h3>
+
+<table>
+  <tr><th>Point</th><th>Find it</th><th>What it is used for</th><th>Feel</th></tr>
+  <tr><td>⭐ <strong>LI4 Hegu</strong> <span class="tag">no pregnancy</span></td><td>Palm open, squeeze thumb against index — the highest point of the muscle mound between them</td><td>Headache, face/tooth pain, neck tension, stress, general pain, immunity (with LV3 = "Four Gates")</td><td>Strong, spreading ache — the classic De Qi</td></tr>
+  <tr><td>⭐ <strong>PC6 Neiguan</strong></td><td>3 finger-widths (2 cun) above the inner wrist crease, between the two central tendons</td><td>Nausea (best-proven point in all acupressure), motion sickness, anxiety, palpitations, hiccups, chest comfort</td><td>Soreness radiating toward fingers or elbow</td></tr>
+  <tr><td>⭐ <strong>HT7 Shenmen</strong></td><td>Inner wrist crease, small hollow on the little-finger side of the tendon</td><td>Insomnia, anxiety, overthinking, palpitations, memory support</td><td>Tender, calming</td></tr>
+  <tr><td><strong>LU7 Lieque</strong></td><td>1.5 cun above wrist crease, in the groove on the thumb side, often across from a bony bump</td><td>Cough, sore throat, colds, headache at back of head</td><td>Slight electric feeling</td></tr>
+  <tr><td><strong>TE5 Waiguan</strong></td><td>2 cun above the <em>back</em> of the wrist, between the two forearm bones</td><td>Fever, stiff neck, ear ringing, shoulder pain, chills</td><td>Deep ache</td></tr>
+  <tr><td><strong>LI11 Quchi</strong></td><td>Bend the elbow fully — the outer end of the crease</td><td>Fever, heat, skin rashes, high-BP support, tennis elbow</td><td>Strong soreness</td></tr>
+  <tr><td><strong>PC8 Laogong</strong></td><td>Centre of the palm — where the tip of the middle finger lands when making a fist</td><td>Calming, night sweats, mouth ulcers, "grounding" hand</td><td>Warmth</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h3>Group B · Head, face &amp; neck</h3>
+<table>
+  <tr><th>Point</th><th>Find it</th><th>Used for</th></tr>
+  <tr><td>⭐ <strong>Yintang</strong> <span class="tag">midline</span></td><td>Midway between the inner ends of the eyebrows</td><td>Calming, insomnia, forehead headache, sinus, "third eye" breathing point</td></tr>
+  <tr><td>⭐ <strong>GV20 Baihui</strong> <span class="tag">midline</span></td><td>Top of head, where a line ear-top-to-ear-top crosses the midline</td><td>Mental clarity, mood lift, dizziness, prolapse, BP regulation, memory</td></tr>
+  <tr><td>⭐ <strong>GB20 Fengchi</strong></td><td>Below the skull bone, in the hollows either side of the thick neck tendon; press upward toward the eyes</td><td>Neck stiffness, tension headache, colds, eye strain, vertigo</td></tr>
+  <tr><td><strong>GV14 Dazhui</strong> <span class="tag">midline</span></td><td>Below the prominent bone (C7) at the base of the neck when the head is nodded</td><td>Fever, chills, immune support, neck</td></tr>
+  <tr><td><strong>LI20 Yingxiang</strong></td><td>Right beside the nostril, in the smile fold</td><td>Blocked nose, sinusitis, loss of smell</td></tr>
+  <tr><td><strong>GB14 Yangbai</strong></td><td>1 cun above the middle of the eyebrow</td><td>Forehead headache, eye strain</td></tr>
+  <tr><td><strong>ST6 Jiache</strong></td><td>One finger-width forward of the jaw angle — bulges when teeth clench</td><td>Toothache, jaw clenching, facial paralysis support</td></tr>
+  <tr><td><strong>GB21 Jianjing</strong> <span class="tag">no pregnancy</span></td><td>Halfway between the base of the neck (C7) and the shoulder tip, on the top of the shoulder muscle</td><td>Shoulder/neck tension, stress knot, headache; use gentle pinch-grasp only</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h3>Group C · Chest &amp; belly (midline CV points)</h3>
+<table>
+  <tr><th>Point</th><th>Find it</th><th>Used for</th></tr>
+  <tr><td>⭐ <strong>CV12 Zhongwan</strong> <span class="tag">midline</span></td><td>On the belly midline, exactly halfway between the breastbone tip and the navel</td><td>Stomach pain, reflux, bloating, nausea — the main stomach point</td></tr>
+  <tr><td>⭐ <strong>ST25 Tianshu</strong></td><td>2 cun on each side of the navel</td><td>Constipation, diarrhoea, belly cramps — the main bowel point</td></tr>
+  <tr><td>⭐ <strong>CV6 Qihai</strong> <span class="tag">midline</span></td><td>1.5 cun below the navel</td><td>Low energy, low BP support, weak digestion, "sea of Qi"</td></tr>
+  <tr><td><strong>CV17 Danzhong</strong> <span class="tag">midline</span></td><td>Midline of the chest at nipple level</td><td>Breath opening, chest tightness, sadness/grief, palpitations</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h3>Group D · Legs &amp; feet</h3>
+<table>
+  <tr><th>Point</th><th>Find it</th><th>Used for</th><th>Notes</th></tr>
+  <tr><td>⭐ <strong>ST36 Zusanli</strong></td><td>Four finger-widths below the bottom border of the kneecap, one thumb-width toward the outside of the shin bone</td><td>The "point of long life": digestion, energy, immunity, recovery, nausea (with PC6), leg strength</td><td>Safe for everyone; use daily</td></tr>
+  <tr><td>⭐ <strong>SP6 Sanyinjiao</strong> <span class="tag">no pregnancy</span></td><td>Four finger-widths above the tip of the inner ankle bone, just behind the shin bone edge</td><td>Period cramps, digestion, sleep, fluid retention, hormonal balance — where Liver, Spleen, Kidney channels meet</td><td>Avoid in pregnancy</td></tr>
+  <tr><td>⭐ <strong>LV3 Taichong</strong></td><td>On top of the foot, in the hollow between the bones of the big and second toe, slide up until you hit bone</td><td>Stress, irritability, headaches, BP support, cramps, eye strain (with LI4 = "Four Gates")</td><td>Often strongly tender in stressed people</td></tr>
+  <tr><td>⭐ <strong>KI1 Yongquan</strong></td><td>Sole of the foot, in the front third, the hollow that appears when the toes curl</td><td>Grounding, insomnia, hot flushes, BP support, anxiety</td><td>Classic evening calm-down point</td></tr>
+  <tr><td><strong>KI3 Taixi</strong></td><td>Halfway between the inner ankle bone and the Achilles tendon</td><td>Kidney/adrenal support, low back pain, fatigue, night sweats</td><td>Core of elderly and CKD-support plans</td></tr>
+  <tr><td><strong>SP9 Yinlingquan</strong></td><td>Below the inner knee, in the hollow under the bone bump</td><td>Swelling/edema, heavy legs, digestion, urinary comfort</td><td>Good for PMS bloating</td></tr>
+  <tr><td><strong>ST40 Fenglong</strong></td><td>Halfway between knee and outer ankle, one thumb outside the shin bone</td><td>Phlegm/mucus, heavy-headedness, weight-support plan, cholesterol (traditional)</td><td>"Phlegm-draining" point</td></tr>
+  <tr><td><strong>ST44 Neiting</strong></td><td>Web between the 2nd and 3rd toes</td><td>Fever with heat, toothache, mouth ulcers, stomach heat</td><td>Good for kids' fevers (light)</td></tr>
+  <tr><td><strong>GB34 Yanglingquan</strong></td><td>In the hollow just below and in front of the small bone head on the outer knee</td><td>Muscle cramps everywhere, tendon stiffness, sciatica support</td><td>"Influential point of muscle"</td></tr>
+  <tr><td><strong>BL60 Kunlun</strong> <span class="tag">no pregnancy</span></td><td>Hollow between the outer ankle bone and the Achilles tendon</td><td>Low back pain, neck pain, ankle stiffness</td><td>Avoid in pregnancy</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h3>Group E · Back points (need a partner, or a tennis ball in a sock against a wall)</h3>
+<table>
+  <tr><th>Point</th><th>Level</th><th>Used for</th></tr>
+  <tr><td>⭐ <strong>BL23 Shenshu</strong></td><td>Waist, level with the 2nd lumbar bone (opposite the navel)</td><td>Kidney vitality, low back pain, fatigue, CKD-support plan, ageing</td></tr>
+  <tr><td><strong>BL13 Feishu</strong></td><td>Upper back, 3rd thoracic</td><td>Cough, asthma support, breathing, skin</td></tr>
+  <tr><td><strong>BL15 Xinshu</strong></td><td>5th thoracic</td><td>Palpitations, sleep, calm</td></tr>
+  <tr><td><strong>BL18 Ganshu</strong></td><td>9th thoracic</td><td>Liver support, eye strain, irritability</td></tr>
+  <tr><td><strong>BL20 Pishu</strong></td><td>11th thoracic</td><td>Digestion, low appetite (children's plan)</td></tr>
+  <tr><td><strong>BL21 Weishu</strong></td><td>12th thoracic</td><td>Stomach pain, reflux</td></tr>
+  <tr><td><strong>BL25 Dachangshu</strong></td><td>4th lumbar</td><td>Constipation, diarrhoea, low back</td></tr>
+</table>
+<div class="callout c-note"><span class="ttl">Ear seeds &amp; hand charts</span>Auricular (ear) acupressure uses a map of the whole body on the ear; the most-used ear point is <strong>ear Shenmen</strong> (the triangular hollow at the top of the ear's central bowl) for calming and sleep, and the <strong>hunger point</strong> near the tragus centre is traditionally used in weight-support plans. Evidence for ear acupressure is modest but growing (e.g., blood-pressure studies); keep pressure very light — the ear is thin.</div>
+</div>
+</section>
+
+<!-- ================= MODULE 5 ================= -->
+<section id="module5">
+<h2>Module 5 · Diagnosis — the questions to ask before any treatment</h2>
+
+<div class="card tint-blue">
+  <p>Good acupressure is 70% observation. Before choosing points, run this interview. It takes 5 minutes and follows the logic of both the traditional <em>Ten Questions</em> and a modern clinical intake. Write the answers down — you will compare them week by week.</p>
+
+  <h3>5.1 The screening interview (in order)</h3>
+  <table>
+    <tr><th>#</th><th>Ask</th><th>Why / what it points to</th></tr>
+    <tr><td>1</td><td><strong>"What troubles you most right now?"</strong> — then: when did it start? What were you doing?</td><td>Chief complaint + onset. Sudden = usually "external" (cold, infection, strain); slow &amp; creeping = usually "internal" (lifestyle, organ, stress).</td></tr>
+    <tr><td>2</td><td><strong>"Rate it 0–10."</strong> What makes it better? What makes it worse? (heat, cold, pressure, movement, food, time of day?)</td><td>Choosing the technique: worse with pressure → light work; worse with cold → warm the area first; worse after meals → stomach meridian.</td></tr>
+    <tr><td>3</td><td><strong>"Point to it."</strong> One place or wandering? Surface or deep?</td><td>Fixed spot → local point. Wandering → treat the channel + stress points (LV3, LI4).</td></tr>
+    <tr><td>4</td><td><strong>Sleep:</strong> "How do you sleep? Trouble falling asleep, staying asleep, or waking early? Dreams?"</td><td>Falling asleep = mind racing (HT7, Yintang). Waking 1–3 am = liver channel time (LV3). Early waking = depletion (KI3, CV6).</td></tr>
+    <tr><td>5</td><td><strong>Digestion:</strong> "Appetite? Bloating? Bowels — how often, what texture? Any reflux?"</td><td>The Stomach/Spleen pair governs energy from food; nearly every chronic plan touches it.</td></tr>
+    <tr><td>6</td><td><strong>Energy &amp; temperature:</strong> "Energy through the day? Warm hands and feet? Sweating — day or night?"</td><td>Afternoon crashes + cold extremities = depletion pattern (ST36, CV6, KI3). Night sweats = "empty heat" (KI3, PC8).</td></tr>
+    <tr><td>7</td><td><strong>Thirst &amp; fluids:</strong> "Thirsty often? Swelling anywhere? Urine — frequency, colour, night waking to pass water?"</td><td>Kidney/bladder channel; crucial screen for diabetes and CKD questions below.</td></tr>
+    <tr><td>8</td><td><strong>Mood:</strong> "Stress level this month? Irritable, sad, or worried more than usual?"</td><td>Irritability → Liver points (LV3, GB20). Worry/overthinking → Spleen (SP6) + HT7. Sadness → CV17, lung.</td></tr>
+    <tr><td>9</td><td><strong>For women:</strong> "Cycle — regular? Painful? Clots? Currently pregnant or possibly pregnant?"</td><td>Pregnancy changes everything: forbidden points list applies.</td></tr>
+    <tr><td>10</td><td><strong>Medications &amp; conditions:</strong> "Any medicines (especially blood thinners, BP, diabetes, thyroid)? Diagnosed conditions? Recent surgery?"</td><td>Safety layer — sets pressure depth and forbidden points.</td></tr>
+  </table>
+
+  <h3>5.2 The red-flag screen — stop and refer if ANY is true</h3>
+  <div class="callout c-warn"><span class="ttl">Refer to a doctor / emergency now</span>
+    <ul class="fl">
+      <li>Chest pain or pressure, pain spreading to jaw/arm, breathlessness at rest → <strong>emergency</strong></li>
+      <li>Face droop, one-sided weakness, slurred speech, sudden worst-ever headache → <strong>emergency (stroke — FAST test)</strong></li>
+      <li>Blood in vomit, stool, urine, or unexplained bruising</li>
+      <li>Severe abdominal pain, rigid belly, vomiting that will not stop</li>
+      <li>Fever above 39.5 °C, fever in a baby under 3 months, fever with stiff neck or rash</li>
+      <li>Blood pressure ≥ 180/120, or symptoms of very low BP with fainting</li>
+      <li>Rapid weight loss, night sweats, lasting lumps; any new lump that grows</li>
+      <li>Sudden vision loss, severe eye pain; suicidal thoughts</li>
+      <li>Painful, red, swollen calf (possible clot); limbs pale/cold/numb (circulation)</li>
+      <li>Breathing: wheeze not responding to inhaler, blue lips, severe asthma attack</li>
+    </ul>
+  </div>
+
+  <h3>5.3 Turn answers into a plan — the matching table</h3>
+  <table>
+    <tr><th>If the pattern is…</th><th>Typical answers</th><th>Treatment principle</th><th>Go-to points</th></tr>
+    <tr><td><strong>Stagnation</strong> (stuck flow)</td><td>Fixed aching pain, worse with sitting still, better with movement, sighing, tender LV3</td><td>Move things</td><td>LI4 + LV3, GB20, local points, kneading</td></tr>
+    <tr><td><strong>Deficiency</strong> (low fuel)</td><td>Tired worse in afternoon, cold extremities, weak voice, pale face, loose stools</td><td>Nourish &amp; warm</td><td>ST36, CV6, SP6, KI3, moxa-warm hands, food-grade plan</td></tr>
+    <tr><td><strong>Heat</strong> (infection/inflammation pattern)</td><td>Fever, red face/throat, thirst, dark urine, restless</td><td>Clear &amp; cool</td><td>LI11, GV14, TE5, ST44, plenty of fluids</td></tr>
+    <tr><td><strong>Phlegm / damp</strong> (sluggish metabolism)</td><td>Heavy body, foggy head, mucus, bloating, swelling, excess weight</td><td>Transform &amp; drain</td><td>ST40, SP9, CV12, ST36, movement, less sugar/dairy</td></tr>
+    <tr><td><strong>Rising / tense</strong> (stress, high BP pattern)</td><td>Headache top/temple, red eyes, irritability, neck tension, palpitations</td><td>Settle downward</td><td>LV3, KI1, GB20, Yintang, slow breathing</td></tr>
+  </table>
+
+  <h3>5.4 Re-check after treatment</h3>
+  <ul class="checklist">
+    <li>Ask the same 0–10 score. Improvement expected: some relief within 5–20 minutes for pain/nausea; 1–2 weeks for sleep, digestion, energy; 4–8 weeks for chronic-support routines.</li>
+    <li>No change after 2 weeks of a correct routine → re-assess, change points, and see a doctor if the complaint persists.</li>
+    <li>Anything worse after a session → stop the plan, check the safety rules, consult a professional.</li>
+  </ul>
+</div>
+</section>
+
+<!-- ================= MODULE 6 ================= -->
+<section id="module6">
+<h2>Module 6 · Treatment Plans — from small complaints to serious conditions</h2>
+<div class="card tint-amber">
+  <p>Every plan follows the same skeleton: <strong>Questions → Red flags → Points &amp; how → Daily routine → Lifestyle support → When to escalate.</strong> Expand what you need. The ⭐ core points come from Module 4; revisit the location instructions when unsure. For all belly routines, press with warm hands 1 hour after meals at the earliest (light kneading around the navel is fine sooner). For all chronic conditions: keep taking prescribed medicine — the plan rides alongside your doctor, never instead of them.</p>
+</div>
+
+<h3>6A · Everyday complaints</h3>
+
+<details class="plan" open>
+<summary>🤕 Headache &amp; migraine support <span class="badge ev-good">GOOD EVIDENCE · pain</span></summary>
+<div class="body">
+  <h4>Ask</h4>
+  <p>Where exactly (temples, forehead, back of head, one side, whole head)? Throbbing or tightening? Before period? After screens? With nausea or aura? How often per week? New pattern after 50, or "worst ever" → doctor first.</p>
+  <ul class="fl"><li>Sudden "worst headache of life", with fever+stiff neck, with weakness/vision loss, or after head injury → emergency.</li></ul>
+  <h4>Points</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">LI4</span></td><td>Firm steady press, the point that aches "just right"</td><td>2 min each side</td></tr>
+    <tr><td><span class="pt">LV3</span></td><td>Press toward the bone; pair with LI4 ("Four Gates")</td><td>2 min each side</td></tr>
+    <tr><td><span class="pt">GB20</span></td><td>Thumbs in the hollows under the skull, press up and slightly toward the eyes</td><td>1–2 min</td></tr>
+    <tr><td><span class="pt">Yintang</span> / <span class="pt">GB14</span></td><td>Forehead type: small circles</td><td>1 min each</td></tr>
+    <tr><td><span class="pt">GB34</span> + pinch <span class="pt">GB21</span> area</td><td>Neck/shoulder tension type</td><td>1 min each</td></tr>
+  </table>
+  <h4>Routine</h4>
+  <p>At first sign of aura/pain: sit, sip water, run the 5-point sequence above (≈10 min). Preventive: Four Gates + GB20 nightly for 3 weeks, then as needed.</p>
+  <h4>Lifestyle</h4>
+  <p>Water intake, regular meals (skipped meals are a top trigger), screen breaks every 30 min, 7–8 h sleep, magnesium-rich food (greens, nuts), track triggers in a diary for 4 weeks.</p>
+  <p><strong>Escalate:</strong> frequency rising, or pain not responding at all → neurologist.</p>
+</div>
+</details>
+
+<details class="plan">
+<summary>😖 Stomach pain, indigestion, reflux &amp; nausea <span class="badge ev-good">GOOD EVIDENCE · nausea (PC6)</span></summary>
+<div class="body">
+  <h4>Ask</h4>
+  <p>Burning (reflux) or cramping? Before/after meals? Which foods? Stress-related? Vomiting or diarrhoea with it? For women: could you be pregnant? (NAUSEA + possible pregnancy → use PC6, which is safe in pregnancy; avoid all other listed points and confirm with a doctor.)</p>
+  <ul class="fl"><li>Severe/radiating belly pain, rigid belly, blood in vomit/stool, vomiting everything &gt;12 h, or pain + fever → emergency care.</li></ul>
+  <h4>Points</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">PC6</span></td><td>Steady press between the tendons — proven for nausea; also calms "stomach flutters"</td><td>2–3 min, repeat 3×/day</td></tr>
+    <tr><td><span class="pt">CV12</span></td><td>Warm hands, gentle kneading circles on the midline</td><td>2 min</td></tr>
+    <tr><td><span class="pt">ST36</span></td><td>Strong steady press — the stomach's own distant point</td><td>2 min each leg</td></tr>
+    <tr><td><span class="pt">ST25</span></td><td>Cramping/gas type: gentle circles both sides of the navel</td><td>2 min</td></tr>
+    <tr><td><span class="pt">LI4</span></td><td>Overall settling</td><td>1 min each side</td></tr>
+  </table>
+  <h4>Routine</h4>
+  <p>Acute: PC6 + CV12 + ST36, sit upright afterwards, walk 10 minutes. Prevention: ST36 + CV12 daily for 2 weeks.</p>
+  <h4>Lifestyle</h4>
+  <p>Smaller meals, chew well, no lying down for 2 h after eating, limit alcohol/very spicy/fried food, peppermint or ginger tea (avoid peppermint with reflux in some people — test), manage meal-time stress.</p>
+  <p><strong>Escalate:</strong> heartburn &gt;2 weeks despite care, swallowing difficulty, weight loss, anaemia → gastroscopy discussion with doctor.</p>
+</div>
+</details>
+
+<details class="plan">
+<summary>🚻 Constipation &amp; diarrhoea <span class="badge ev-mod">MODEST EVIDENCE</span></summary>
+<div class="body">
+  <h4>Ask</h4>
+  <p>How many days without a stool? Straining, hard pellets (constipation) or loose/watery many times a day (diarrhoea)? New medication (iron, opioids)? Blood or mucus? Travel or new food?</p>
+  <ul class="fl"><li>Blood in stool, no stool + vomiting + ballooning belly, &gt;5 days watery diarrhoea, or signs of dehydration → doctor.</li></ul>
+  <h4>Constipation points</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">ST25</span></td><td>Circles clockwise (direction of the bowel), both sides</td><td>3 min</td></tr>
+    <tr><td><span class="pt">BL25</span> / <span class="pt">BL23</span></td><td>Partner or ball against wall, low back level</td><td>1 min each</td></tr>
+    <tr><td><span class="pt">ST36</span> + <span class="pt">SP6</span></td><td>Steady press both</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">LI4</span></td><td>Settles the gut</td><td>1 min each side</td></tr>
+  </table>
+  <h4>Diarrhoea points</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">ST25</span></td><td>Counter-clockwise circles, lighter</td><td>2 min</td></tr>
+    <tr><td><span class="pt">CV12</span> + <span class="pt">ST36</span></td><td>Steady, warming (rub hands hot first)</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">SP9</span></td><td>For watery, gurgling type</td><td>1 min each</td></tr>
+  </table>
+  <h4>Lifestyle</h4>
+  <p>Constipation: 25–30 g fibre/day, 1.5–2 L water, warm water on waking, walk after meals, toilet footstool posture. Diarrhoea: oral rehydration, bland food, no dairy until settled 48 h.</p>
+</div>
+</details>
+
+<details class="plan">
+<summary>😴 Poor sleep, stress &amp; anxiety <span class="badge ev-good">GOOD/MODEST EVIDENCE</span></summary>
+<div class="body">
+  <h4>Ask</h4>
+  <p>Cannot fall asleep (racing mind) or wake at 3 am? Screens before bed? Caffeine after 2 pm? Any breathing pauses/snoring (→ doctor, possible sleep apnoea)? Chest tightness, palpitations?</p>
+  <h4>Evening wind-down sequence (15 min, in bed)</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">Yintang</span></td><td>Slow small circles while breathing 4-in / 6-out</td><td>2 min</td></tr>
+    <tr><td><span class="pt">HT7</span></td><td>Steady gentle press, both wrists</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">PC6</span></td><td>For racing heart</td><td>1 min each</td></tr>
+    <tr><td><span class="pt">KI1</span></td><td>Warm palm pressing the sole "grounds" the mind</td><td>2 min each foot</td></tr>
+    <tr><td><span class="pt">SP6</span></td><td>For a busy, worried mind <span class="tag">not in pregnancy</span></td><td>1 min each</td></tr>
+    <tr><td>Ear Shenmen</td><td>Light press on the triangular hollow of the ear</td><td>1 min</td></tr>
+  </table>
+  <h4>Daytime anxiety rescue</h4>
+  <p><span class="pt">LI4</span> + <span class="pt">PC6</span> + slow exhale-focused breathing (4 in, 8 out, 10 rounds). This 3-minute reset is the single most useful tool in this course for panic moments.</p>
+  <h4>Lifestyle</h4>
+  <p>Fixed wake time, daylight in the morning, caffeine cut-off 8 h before bed, dim light after 21:00, no news/screens in bed, worry journal (write tomorrow's 3 tasks), 20–30 min daily walk.</p>
+  <p><strong>Escalate:</strong> insomnia &gt;1 month affecting daytime function, panic attacks, low mood most days → GP/psychologist.</p>
+</div>
+</details>
+
+<details class="plan">
+<summary>🤧 Cold, cough &amp; sinus support <span class="badge ev-mod">MODEST EVIDENCE · comfort</span></summary>
+<div class="body">
+  <h4>Ask</h4>
+  <p>Fever? Phlegm colour? Cough dry or chesty? Sinus pain on bending forward? Asthma/inhalers? Symptoms &gt;3 weeks (→ doctor)?</p>
+  <h4>Points</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">LU7</span></td><td>Steady press — cough, sore throat</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">LI20</span></td><td>Small firm circles beside each nostril, breathe in slowly as you press</td><td>1 min each</td></tr>
+    <tr><td><span class="pt">GB20</span> + <span class="pt">GV14</span></td><td>Neck base work for the "coming down with something" feeling</td><td>2 min</td></tr>
+    <tr><td><span class="pt">TE5</span></td><td>Fever/chills regulation</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">ST40</span></td><td>Chesty phlegm type</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">BL13</span></td><td>Partner presses or ball, upper back</td><td>1 min</td></tr>
+  </table>
+  <h4>Routine</h4>
+  <p>3×/day during the cold; steam inhalation 10 min after the LI20 round; extra fluids and rest.</p>
+  <h4>Lifestyle</h4>
+  <p>Hand hygiene, humidify bedroom, honey (over 1 year old) for night cough, vitamin-C-rich food. Antibiotics do nothing for common colds — acupressure here is comfort care while the immune system works.</p>
+  <p><strong>Escalate:</strong> breathlessness, chest pain, fever &gt;3 days, cough &gt;3 weeks → doctor.</p>
+</div>
+</details>
+
+<details class="plan">
+<summary>🦟 Fever support (comfort care) <span class="badge ev-trad">TRADITIONAL · adjunct only</span></summary>
+<div class="body">
+  <div class="callout c-warn"><span class="ttl">Fever is a defence, not an enemy</span>Acupressure never replaces paracetamol/ibuprofen dosing, medical review of the cause, or emergency care for the red flags below. Use these points only for comfort while monitoring.</div>
+  <ul class="fl"><li>Infant &lt;3 months with any fever; fever &gt;39.5 °C; stiff neck, purple rash, confusion, seizure, difficulty breathing → emergency now.</li></ul>
+  <h4>Points</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">GV14</span></td><td>Steady press at the neck base</td><td>2 min</td></tr>
+    <tr><td><span class="pt">LI11</span></td><td>The classic "clear heat" point</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">TE5</span></td><td>Chills/sweat regulation</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">ST44</span></td><td>Light press (good for children, 30 s)</td><td>1 min each</td></tr>
+  </table>
+  <h4>Support</h4>
+  <p>Fluids every 15 min, light clothing, lukewarm sponging, rest. Check temperature every 4 h and watch the person, not just the number.</p>
+</div>
+</details>
+
+<h3>6B · Pain, cramps &amp; body ache</h3>
+
+<details class="plan">
+<summary>🩸 Menstrual cramps <span class="badge ev-good">GOOD EVIDENCE · dysmenorrhea</span></summary>
+<div class="body">
+  <h4>Ask</h4>
+  <p>Which day of the cycle is worst? Clots, heavy flow? Pain radiating to lower back? Cycle regular? Could you be pregnant? (If pregnant and cramping → doctor, not acupressure.) Pain that is new, severe or different from usual → gynaecologist.</p>
+  <h4>Points</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">SP6</span></td><td>The classic cramp point — deep steady press, often distinctly tender <span class="tag">not if pregnant</span></td><td>3 min each</td></tr>
+    <tr><td><span class="pt">LV3</span></td><td>With LI4 — moves the "stuck" feeling</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">CV6</span></td><td>Warm palm, slow circles below the navel</td><td>3 min</td></tr>
+    <tr><td><span class="pt">SP9</span></td><td>For the heavy, bloated, watery type</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">HT7</span></td><td>For the mood/irritability component</td><td>1 min each</td></tr>
+  </table>
+  <h4>Routine</h4>
+  <p>Start <strong>3 days before</strong> expected period, 2×/day — prevention beats treatment. During pain: heat pack on the belly + SP6/LV3 session; most trials show relief within 20–30 minutes.</p>
+  <h4>Lifestyle</h4>
+  <p>Warm food and drinks during the period, less cold/raw and less caffeine that week, regular exercise through the month (strongly reduces cramp severity), sleep.</p>
+  <p><strong>Escalate:</strong> pain stopping daily life despite care, very heavy bleeding (soaking a pad hourly), pain between periods → gynaecologist.</p>
+</div>
+</details>
+
+<details class="plan">
+<summary>💪 Neck, shoulder &amp; low back pain; general body ache <span class="badge ev-good">GOOD/MODEST EVIDENCE</span></summary>
+<div class="body">
+  <h4>Ask</h4>
+  <p>After a fall or lifting injury? (Trauma → medical check first.) Numbness/tingling down arm or leg? Bladder/bowel problems with back pain → emergency. Fever with back pain → doctor. Otherwise mechanical tension is the usual story.</p>
+  <h4>Neck &amp; shoulders</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">GB20</span></td><td>Press up into the skull hollows while slowly nodding</td><td>2 min</td></tr>
+    <tr><td><span class="pt">GB21</span> area</td><td>Pinch the shoulder-muscle belly between thumb and fingers <span class="tag">not in pregnancy</span></td><td>1 min each</td></tr>
+    <tr><td><span class="pt">TE5</span></td><td>Distant neck point on the forearm</td><td>2 min each</td></tr>
+  </table>
+  <h4>Low back</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">BL23</span></td><td>Ball or partner, waist level — gentle circles</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">BL25</span></td><td>Lower, at belt level</td><td>1 min each</td></tr>
+    <tr><td><span class="pt">KI3</span></td><td>Deep-tiredness type back pain</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">BL60</span> + <span class="pt">GB34</span></td><td>Stiff, "rusty gate" type <span class="tag">BL60 not in pregnancy</span></td><td>2 min each</td></tr>
+  </table>
+  <h4>Whole-body ache / post-viral / flu-like</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">ST36</span> + <span class="pt">SP6</span></td><td>The recovery pair</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">LI4</span> + <span class="pt">LV3</span></td><td>Four Gates — general ache and tension</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">CV6</span></td><td>Re-energising</td><td>2 min</td></tr>
+    <tr><td><span class="pt">GV14</span> + <span class="pt">TE5</span></td><td>If ache comes with chills/fever</td><td>2 min</td></tr>
+  </table>
+  <h4>Routine &amp; lifestyle</h4>
+  <p>2×/day; move gently between sessions (walks beat bed rest for backs); heat for stiff-achy, cold pack only in first 48 h after strain; check pillow height and chair setup; strengthen core and glutes 10 min/day.</p>
+  <p><strong>Escalate:</strong> pain &gt;6 weeks, night pain, weight loss, numbness spreading → doctor.</p>
+</div>
+</details>
+
+<details class="plan">
+<summary>🦵 Leg cramps &amp; restless legs (night cramps, calf cramps) <span class="badge ev-mod">MODEST EVIDENCE</span></summary>
+<div class="body">
+  <h4>Ask</h4>
+  <p>Cramps at night? After exercise? Any diuretic ("water tablet") or statin use? Swelling, one-sided calf pain/redness (→ doctor, possible clot)? For pregnant women: use gentle SP6/LV3 circles only after the first trimester discussion with your midwife.</p>
+  <h4>Points</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">GB34</span></td><td>"Master of muscle &amp; tendon" — firm press</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">SP6</span> + <span class="pt">SP9</span></td><td>Inner-calf line, press and gently stretch</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">KI3</span></td><td>Ankle hollow, for night cramps</td><td>1 min each</td></tr>
+  </table>
+  <h4>Routine</h4>
+  <p>During a cramp: stretch the calf (toes toward shin) first, then press GB34 + SP6. Prevention: nightly 5-minute routine + calf stretches before bed.</p>
+  <h4>Lifestyle</h4>
+  <p>Hydration with a pinch of electrolytes after sweating, magnesium-rich foods (leafy greens, pumpkin seeds, beans), not sleeping with pointed toes, gentle walking.</p>
+</div>
+</details>
+
+<h3>6C · Long-term conditions — support plans (medical care leads)</h3>
+
+<details class="plan">
+<summary>📈 High blood pressure — support plan <span class="badge ev-risk">MEDICAL CARE LEADS</span> <span class="badge ev-mod">MODEST EVIDENCE as adjunct</span></summary>
+<div class="body">
+  <div class="callout c-warn"><span class="ttl">Reality check (verified)</span>Trials of acupuncture-style stimulation show <em>modest</em> BP-lowering as an <em>add-on</em>, but a 2026 N-of-1 trial series of self-administered acupressure found <strong>no group-level BP change</strong> — individual responses varied. So: take your prescribed medication exactly as prescribed, measure BP at home, and treat this plan as stress-and-circulation support that <em>may</em> help a little. Never stop or adjust medication yourself.</div>
+  <h4>Ask</h4>
+  <p>Last reading? On which medicines? Headaches at the back of the head, dizziness, red face, palpitations, poor sleep, high salt intake, alcohol, smoking, family history? <span class="tag">BP ≥180/120 or chest pain/vision changes → emergency</span></p>
+  <h4>Points (daily, 12 min)</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">LV3</span></td><td>Firm press — trialled for BP support</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">KI1</span></td><td>Press to "draw tension downward"</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">GB20</span></td><td>Releases neck tension that rides with BP</td><td>1–2 min</td></tr>
+    <tr><td><span class="pt">LI11</span></td><td>Traditional "clear heat" point</td><td>1 min each</td></tr>
+    <tr><td><span class="pt">PC6</span></td><td>Palpitations/anxiety component</td><td>1 min each</td></tr>
+    <tr><td>Ear Shenmen</td><td>Light — auricular work has the best adjunct signal</td><td>1 min each ear</td></tr>
+  </table>
+  <h4>Routine</h4>
+  <p>Morning: LV3 + KI1 + GB20. Evening: repeat + KI1 foot soak (warm water 15 min) before bed. Measure BP before and 30 min after sessions for the first 2 weeks and log it — you are the trial.</p>
+  <h4>Lifestyle (this is where most of the effect lives)</h4>
+  <p>Salt &lt;5 g/day, DASH-style plate (half vegetables), 150 min/week brisk walking, 5 kg weight loss if overweight (≈5 mmHg), alcohol down, stop smoking, 7 h sleep, treat snoring/apnoea. These individually out-perform any acupressure study.</p>
+</div>
+</details>
+
+<details class="plan">
+<summary>📉 Low blood pressure &amp; dizziness on standing <span class="badge ev-trad">TRADITIONAL · supportive</span></summary>
+<div class="body">
+  <h4>Ask</h4>
+  <p>Reading? Faint on standing or after meals? On BP-lowering or heart medicines? Anaemia symptoms (pale, breathless on stairs)? Thyroid issues? Bleeding anywhere?</p>
+  <ul class="fl"><li>Fainting, chest pain, black stools (bleeding), irregular heartbeat → doctor now.</li></ul>
+  <h4>Points (morning, before getting up)</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">CV6</span></td><td>"Sea of Qi" — firm warming press</td><td>3 min</td></tr>
+    <tr><td><span class="pt">ST36</span></td><td>Strengthens from the root</td><td>3 min each</td></tr>
+    <tr><td><span class="pt">GV20</span></td><td>Lifts the "sinking" feeling — light tap for 30 s</td><td>1 min</td></tr>
+    <tr><td><span class="pt">KI3</span> + <span class="pt">SP6</span></td><td>Deep reserves</td><td>1 min each</td></tr>
+  </table>
+  <h4>Lifestyle</h4>
+  <p>Rise in stages (sit → dangle → stand), more water + a little extra salt <em>only if your doctor agrees</em>, compression socks, smaller frequent meals, avoid long hot showers, ankle-pumping exercises while sitting.</p>
+</div>
+</details>
+
+<details class="plan">
+<summary>🍬 Diabetes — daily support plan <span class="badge ev-risk">MEDICAL CARE LEADS</span> <span class="badge ev-low">PRELIMINARY EVIDENCE</span></summary>
+<div class="body">
+  <div class="callout c-warn"><span class="ttl">Non-negotiables</span>Acupressure does not lower blood glucose reliably and must never replace insulin, tablets, diet advice or monitoring. The goals of this plan are circulation, nerve comfort, digestion, stress and sleep — factors that genuinely affect daily diabetes life. Check feet daily; report any wound.</div>
+  <h4>Ask</h4>
+  <p>Type 1 or 2? Current HbA1c? Medicines (insulin timing matters for meal plans)? Tingling/numbness in feet (neuropathy)? Wounds that heal slowly? Thirst, urination at night? Vision changes?</p>
+  <ul class="fl"><li>Very high or low glucose readings, vomiting with high glucose, foot ulcers, sudden vision change → medical care.</li></ul>
+  <h4>Points (daily, 15 min, light pressure — skin may be less sensitive)</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">ST36</span> + <span class="pt">SP6</span></td><td>The spleen-pancreas support pair; small trials in diabetic populations</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">CV12</span></td><td>Digestive centre — gas/bloating common in diabetes</td><td>2 min</td></tr>
+    <tr><td><span class="pt">KI3</span> + <span class="pt">BL23</span></td><td>Kidney support (kidneys are at risk in diabetes)</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">LV3</span></td><td>Circulation &amp; stress</td><td>1 min each</td></tr>
+    <tr><td>Foot routine</td><td>Palm strokes sole → toes both feet (never press wounds; inspect skin before and after)</td><td>3 min</td></tr>
+  </table>
+  <h4>Lifestyle (evidence-graded, far stronger than any point)</h4>
+  <p>Reduce refined sugar and sweet drinks; plate method (½ vegetables, ¼ protein, ¼ whole grain); 30 min walk after the largest meal (proven glucose-lowering); resistance exercise 2×/week; sleep 7 h; annual eye and kidney checks; daily foot check with mirror.</p>
+</div>
+</details>
+
+<details class="plan">
+<summary>🩺 Chronic kidney disease (CKD) — comfort &amp; support plan <span class="badge ev-risk">MEDICAL CARE LEADS</span> <span class="badge ev-low">PRELIMINARY EVIDENCE</span></summary>
+<div class="body">
+  <div class="callout c-warn"><span class="ttl">Be careful here</span>CKD management (blood pressure, phosphate, potassium, anaemia, dialysis timing) belongs entirely to your nephrology team. Some acupressure trials in dialysis patients report better sleep and less fatigue — symptom support only. Avoid deep leg pressure if on blood thinners or if legs are swollen from fluid overload.</div>
+  <h4>Ask</h4>
+  <p>Stage of CKD? On dialysis — which days? Blood pressure and diabetes control? Itching, cramps, restless legs, poor sleep, fatigue, poor appetite? Swelling?</p>
+  <h4>Points (gentle, 12 min, on non-dialysis days ideally)</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">KI3</span></td><td>Light press — the kidney channel's source point</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">BL23</span></td><td>Ball/partner, waist level, very gentle circles</td><td>2 min</td></tr>
+    <tr><td><span class="pt">ST36</span></td><td>Appetite, energy, digestion</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">SP6</span></td><td>For cramps and restlessness <span class="tag">light if on thinners</span></td><td>1 min each</td></tr>
+    <tr><td><span class="pt">HT7</span> + <span class="pt">KI1</span></td><td>Sleep support in the evening</td><td>2 min each</td></tr>
+  </table>
+  <h4>Lifestyle</h4>
+  <p>Follow the renal diet your team gives (potassium/phosphate/fluid rules vary by stage — never guess); BP control at home; gentle daily walking; skin moisturising for itch; sleep hygiene; keep a symptom diary to share at clinic visits.</p>
+</div>
+</details>
+
+<details class="plan">
+<summary>❤️ Heart health — daily protective routine <span class="badge ev-risk">MEDICAL CARE LEADS</span> <span class="badge ev-mod">MODEST EVIDENCE · stress/circulation</span></summary>
+<div class="body">
+  <h4>Ask</h4>
+  <p>Any diagnosed heart condition, stents, rhythm problems, blood thinners? Cholesterol and BP numbers? Smoking? Family history? Chest discomfort on exertion?</p>
+  <ul class="fl"><li><strong>Any chest pain/pressure, pain to jaw/arm, cold sweat, breathlessness → call emergency immediately. Do not "wait and press points."</strong></li></ul>
+  <h4>Points (daily 10 min — calming the autonomic system is the mechanism)</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">PC6</span></td><td>Pericardium channel — the "heart protector"</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">CV17</span></td><td>Light circles, breathe deeply into the chest</td><td>2 min</td></tr>
+    <tr><td><span class="pt">BL15</span></td><td>Ball/partner between the shoulder blades</td><td>1 min</td></tr>
+    <tr><td><span class="pt">HT7</span></td><td>Sleep and rhythm comfort</td><td>1 min each</td></tr>
+    <tr><td><span class="pt">LV3</span> + <span class="pt">LI4</span></td><td>Four Gates — circulation and stress</td><td>2 min</td></tr>
+  </table>
+  <h4>Lifestyle (these are the true artery-protectors)</h4>
+  <p>Not smoking (the single biggest win), Mediterranean-style eating, 150+ min/week movement, BP and cholesterol at target, weight, sleep apnoea treated, strong social connection and stress practice (acupressure + breathing counts here), dental hygiene (gum inflammation links to heart risk).</p>
+</div>
+</details>
+
+<details class="plan">
+<summary>🫀 Arterial blockage after diagnosis — what acupressure CAN and CANNOT do <span class="badge ev-risk">MEDICAL CARE LEADS · important honesty</span></summary>
+<div class="body">
+  <div class="callout c-warn"><span class="ttl">Read this first</span><strong>No acupressure point, herb, or massage can remove plaque or "unblock" an artery.</strong> Claims like that are false and dangerous. Established plaque is managed by doctors with medication (statins, blood-pressure drugs, antiplatelets), angioplasty/stenting, or bypass. What a daily acupressure routine <em>can</em> genuinely add after diagnosis is: lower stress load, better sleep, support for smoking cessation, comfort during cardiac rehabilitation, and a daily ritual that keeps you engaged in your recovery.</div>
+  <h4>Ask / coordinate</h4>
+  <p>Which artery, what treatment was done (stent? bypass? medication only)? Current exercise prescription (cardiac rehab)? Blood thinners (→ light pressure only)?</p>
+  <h4>Support routine (10 min, gentle)</h4>
+  <p>PC6 + CV17 + HT7 (calm, chest comfort) · LV3 + KI1 (circulation, evening) · Four Gates on stressful days · BL15 ball work during rehab rest days.</p>
+  <h4>Red flags (emergency)</h4>
+  <ul class="fl">
+    <li>Chest pain/pressure &gt;a few minutes, or with nausea/sweating/breathlessness</li>
+    <li>Leg pain on walking that stops you (worsening claudication), or a cold pale painful limb</li>
+    <li>Sudden weakness, speech or vision change (stroke)</li>
+  </ul>
+  <h4>Lifestyle targets after arterial diagnosis</h4>
+  <p>Stop smoking 100%; statin and BP adherence; cardiac rehab attendance (proven mortality benefit); 30 min walking most days as prescribed; plant-forward diet; weight and glucose control; flu vaccination; mood care — depression after a cardiac event is common and treatable.</p>
+</div>
+</details>
+
+<details class="plan">
+<summary>🫁 Improving lung function — COPD/asthma support &amp; breathing training <span class="badge ev-mod">MODEST EVIDENCE · adjunct</span></summary>
+<div class="body">
+  <div class="callout c-note"><span class="ttl">Division of labour</span>Inhalers, pulmonary rehab and vaccinations do the heavy lifting. Acupressure adds relaxation of the accessory breathing muscles and anxiety control — small trials in COPD suggest improved quality-of-life scores. Never press the chest hard; never delay the inhaler.</div>
+  <h4>Ask</h4>
+  <p>Diagnosis (asthma/COPD)? Reliever inhaler use per week (more than 3×/week → review needed)? Breathlessness score 0–10? Cough dry or phlegmy? Smoking? Anxiety when breathless?</p>
+  <ul class="fl"><li>Blue lips, inhaler not working, breathlessness at rest, fever + worsening breathlessness → emergency.</li></ul>
+  <h4>Points (daily 12 min)</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">CV17</span></td><td>Gentle circles while taking slow "belly breaths"</td><td>2 min</td></tr>
+    <tr><td><span class="pt">LU7</span></td><td>Cough and throat</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">BL13</span></td><td>Ball between shoulder blades, breathe out slowly</td><td>2 min</td></tr>
+    <tr><td><span class="pt">ST36</span></td><td>Endurance and immune tone</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">PC6</span> + <span class="pt">HT7</span></td><td>Breathlessness anxiety</td><td>1 min each</td></tr>
+    <tr><td><span class="pt">ST40</span></td><td>Phlegm type</td><td>1 min each</td></tr>
+  </table>
+  <h4>Breathing drills (the real lung trainers)</h4>
+  <p>Pursed-lip breathing (in 2 s, out 4 s) 5 min twice daily · diaphragmatic breathing lying with a hand on the belly · once stable, daily brisk walking or singing/humming for breath control. Get flu, COVID and pneumonia vaccines per your doctor's advice.</p>
+</div>
+</details>
+
+<details class="plan">
+<summary>⚖️ Weight-loss support plan <span class="badge ev-mod">MODEST/LOW EVIDENCE · adjunct</span></summary>
+<div class="body">
+  <div class="callout c-note"><span class="ttl">Honest framing</span>Ear acupressure and body-point trials show small short-term effects on appetite and weight versus controls — nothing that competes with diet quality, calorie balance and movement. Use points for cravings, stress-eating and digestion comfort.</div>
+  <h4>Ask</h4>
+  <p>When do cravings hit (time, emotion)? Bloating? Bowels? Sleep (short sleep drives hunger hormones)? Thyroid tested? Medicines that affect weight?</p>
+  <h4>Points (2×/day, 8 min)</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">CV12</span></td><td>Satiety &amp; digestion awareness — press before meals</td><td>1–2 min</td></tr>
+    <tr><td><span class="pt">ST36</span> + <span class="pt">ST40</span></td><td>Metabolism &amp; the "damp/phlegm" sluggish pattern</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">SP9</span> + <span class="pt">SP6</span></td><td>Water retention, heavy legs</td><td>1 min each</td></tr>
+    <tr><td><span class="pt">LV3</span></td><td>Stress/frustration eating</td><td>1 min each</td></tr>
+    <tr><td><span class="pt">HT7</span> + ear Shenmen</td><td>Night cravings, emotional eating</td><td>1 min each</td></tr>
+    <tr><td>Ear "hunger" point</td><td>Light press on tragus centre when a craving peaks</td><td>30–60 s</td></tr>
+  </table>
+  <h4>Cravings?</h4>
+  <p>Use the dedicated <strong>Food-craving control plan (6F)</strong> — the 90-second craving protocol and prevention routine.</p>
+  <h4>Lifestyle (do these and the points become garnish)</h4>
+  <p>Protein at breakfast; half the plate vegetables; drink water before meals; walk 30–45 min daily (post-meal walks best); 7–8 h sleep; no screens while eating; weigh weekly not daily; plan one treat meal — sustainability beats perfection.</p>
+</div>
+</details>
+
+<details class="plan">
+<summary>🛡️ Infection support — immunity &amp; local infection comfort <span class="badge ev-low">PRELIMINARY · comfort only</span></summary>
+<div class="body">
+  <div class="callout c-warn"><span class="ttl">Acupressure treats NO infection</span>Bacterial infections need medical assessment and often antibiotics; viral infections need time, rest and monitoring. <strong>Never press on or near an infected area</strong> (red, hot, swollen, pus) — pressure can spread inflammation. Points here support sleep, stress and comfort, which do influence immune function.</div>
+  <h4>Ask — where is the infection?</h4>
+  <table><tr><th>Site</th><th>Comfort support (away from the site)</th><th>Non-negotiable</th></tr>
+    <tr><td><strong>Throat / tonsils</strong></td><td>LU7, LI4, CV17 breathing + warm salt gargle</td><td>Pus, one-sided swelling, drooling, can't swallow → urgent</td></tr>
+    <tr><td><strong>Sinus / nose</strong></td><td>LI20, Yintang, GB20 + steam</td><td>Swelling around the eye, high fever → urgent</td></tr>
+    <tr><td><strong>Ear</strong></td><td>TE5, GB20 (neck/ear channel) — never inside the ear</td><td>Ear pain with fever in a child → doctor (may need antibiotics)</td></tr>
+    <tr><td><strong>Chest / cough</strong></td><td>BL13, CV17, LU7, ST40</td><td>Breathlessness, chest pain, green sputum + fever &gt;3 days → doctor</td></tr>
+    <tr><td><strong>Urinary</strong></td><td>SP6, SP9, CV6 + lots of water</td><td>Burning + fever/back pain (kidney) or blood → doctor today</td></tr>
+    <tr><td><strong>Skin / wound / tooth</strong></td><td>LI11, TE5 — general heat-clearing, far from the site</td><td>Spreading redness, red streaks, fever → emergency (cellulitis/sepsis)</td></tr>
+    <tr><td><strong>Stomach / gut</strong></td><td>ST36, CV12, ST25 + rehydration</td><td>Blood, severe pain, no fluids kept down → urgent</td></tr>
+  </table>
+  <h4>General resilience routine (10 min/day, 4 weeks)</h4>
+  <p>ST36 (2 min each) · LI11 (1 min each) · GV14 (1 min) · Four Gates (2 min) · CV6 (2 min). Plus: sleep 7–8 h (the strongest immune lever), protein with each meal, Vitamin-C/Zinc-rich foods, movement, no smoking, flu/COVID vaccination per age and doctor advice.</p>
+</div>
+</details>
+
+<h3>6D · Children — wellbeing, growth &amp; brain development</h3>
+
+<details class="plan">
+<summary>🧒 Children's daily wellbeing routine (2–12 years) <span class="badge ev-trad">TRADITIONAL · gentle care</span></summary>
+<div class="body">
+  <div class="callout c-safe"><span class="ttl">Children's rules</span>Use the pad of a finger, <strong>light playful pressure (2–3/10), 30–60 seconds per point</strong>, while chatting or telling a story — it should feel like a hug, not a treatment. Never wake a sleeping child to press points. Anything beyond simple comfort in a child belongs with a paediatrician.</div>
+  <h4>Ask (or observe)</h4>
+  <p>Appetite? Sleep? Mood after school? Tummy aches without other symptoms (very common, usually functional)? Screen time? Bowels? Any fever or illness → paediatric rules apply first.</p>
+  <h4>Everyday comfort points (both sides unless midline)</h4>
+  <table><tr><th>Situation</th><th>Points</th><th>How</th></tr>
+    <tr><td>Tummy ache / gas</td><td><span class="pt">CV12</span>, <span class="pt">ST25</span>, <span class="pt">ST36</span></td><td>Warm hand, clockwise circles around the navel for 2–3 min — children respond quickly</td></tr>
+    <tr><td>Can't settle to sleep</td><td><span class="pt">Yintang</span>, <span class="pt">HT7</span>, <span class="pt">KI1</span></td><td>"Goodnight ritual": 30 s Yintang circles, 30 s each HT7, 30 s sole press with a bedtime story</td></tr>
+    <tr><td>Blocked nose / cold</td><td><span class="pt">LI20</span>, <span class="pt">GB20</span>, <span class="pt">LU7</span></td><td>30 s each, light; plus saline drops and fluids</td></tr>
+    <tr><td>Mild fever comfort</td><td><span class="pt">LI11</span>, <span class="pt">ST44</span></td><td>30–60 s, very light; fluids + paediatric paracetamol dosing as directed; red flags → doctor</td></tr>
+    <tr><td>Picky appetite</td><td><span class="pt">ST36</span>, <span class="pt">BL20</span></td><td>30 s each before meals; fixed meal/snack times; children "eat with their eyes" — involve them in cooking</td></tr>
+    <tr><td>Exam nerves / tears</td><td><span class="pt">HT7</span>, <span class="pt">PC6</span>, Yintang</td><td>Teach them self-press: "squeeze your wrist door" 30 s + 5 slow breaths</td></tr>
+  </table>
+  <h4>Supporting growth &amp; height — the honest version</h4>
+  <div class="callout c-note"><span class="ttl">No point makes bones longer</span>Adult height is set by genetics plus nutrition, sleep and health during the growth years. There is no clinical evidence that acupressure increases height. What traditional practice (and common sense) <em>can</em> support are the true growth levers, and the points are a nice ritual attached to them:</div>
+  <ul class="checklist">
+    <li><strong>Sleep 9–11 h</strong> — growth hormone pulses in deep sleep. Ritual: Yintang + KI1 sole press at lights-out.</li>
+    <li><strong>Protein + calcium + vitamin D:</strong> eggs, dal/beans, dairy or fortified alternatives, greens, sunlight 20 min/day. Ritual: ST36 + BL20 before meals.</li>
+    <li><strong>1 h daily running/jumping/skipping</strong> — mechanical loading and appetite. Ritual: quick sole-tap "wake the feet" after play.</li>
+    <li><strong>Regular growth monitoring</strong> on the child's growth curve with the paediatrician — falling off the curve is a medical matter, not an acupressure one.</li>
+  </ul>
+</div>
+</details>
+
+<details class="plan">
+<summary>🧠 Brain development, focus &amp; memory (children &amp; students) <span class="badge ev-low">PRELIMINARY · study-support</span></summary>
+<div class="body">
+  <div class="callout c-note"><span class="ttl">What actually builds young brains</span>Sleep, play, reading aloud, conversation, movement, nutrition and low chronic stress. Small trials suggest scalp/wrist acupressure can improve alertness and reduce test anxiety for some students; treat the routine below as a focus ritual, not a booster drug.</div>
+  <h4>Pre-study focus ritual (5 min)</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">GV20</span></td><td>Light tap or gentle press — "wake the crown"</td><td>30 s</td></tr>
+    <tr><td><span class="pt">Yintang</span></td><td>Slow circles + 10 slow breaths — resets attention</td><td>1 min</td></tr>
+    <tr><td><span class="pt">HT7</span> + <span class="pt">PC6</span></td><td>Both wrists — calm alertness</td><td>1 min</td></tr>
+    <tr><td><span class="pt">LI4</span> + <span class="pt">LV3</span></td><td>Four Gates — clears the "foggy" feeling</td><td>1 min</td></tr>
+    <tr><td>Scalp taps</td><td>Fingertips tap all over the scalp like rain</td><td>1 min</td></tr>
+  </table>
+  <h4>Memory &amp; study method (evidence-based, pair with the ritual)</h4>
+  <p>Spaced repetition (review at 1 day / 3 days / 1 week), active recall (test yourself, don't reread), teach the topic aloud to someone, 25-min focus blocks with 5-min movement breaks, sleep 8–10 h (memory consolidates in sleep), omega-3-rich food, hydration, and morning daylight.</p>
+  <h4>For adults — memory maintenance</h4>
+  <p>Same ritual + <span class="pt">KI3</span> + <span class="pt">BL23</span> (traditional "reserves" points) 3×/week. Evidence for acupressure in dementia care is limited to agitation/sleep comfort in small trials — cognitive decline itself needs medical evaluation (memory clinic).</p>
+</div>
+</details>
+
+<h3>6E · Ageing well — the elders' plan (60+)</h3>
+
+<details class="plan">
+<summary>👵 Elders' better-health routine <span class="badge ev-mod">MODEST EVIDENCE · comfort/balance/sleep</span></summary>
+<div class="body">
+  <div class="callout c-safe"><span class="ttl">Elder rules</span>Thin skin, blood thinners, diabetes — use light pressure 2–4/10, shorter holds (1 min), always check skin after. Do sessions seated. Nothing here replaces cardiology, neurology or geriatric care.</div>
+  <h4>Ask</h4>
+  <p>Sleep? Balance/falls? Appetite and taste? Bowels? Aches? Loneliness/mood? All medicines (polypharmacy is a big risk)? Hearing/vision checks up to date?</p>
+  <h4>The daily 15-minute elder routine</h4>
+  <table><tr><th>When</th><th>Points</th><th>Goal</th></tr>
+    <tr><td>Morning, seated</td><td><span class="pt">ST36</span> 2 min each · <span class="pt">CV6</span> 2 min · light <span class="pt">GV20</span> tap 30 s</td><td>Energy, appetite, alertness</td></tr>
+    <tr><td>Afternoon walk end</td><td><span class="pt">KI3</span> + <span class="pt">SP6</span> 1 min each · ankle circles</td><td>Circulation, balance confidence</td></tr>
+    <tr><td>Evening</td><td><span class="pt">HT7</span> 1 min each · <span class="pt">KI1</span> warm palm 2 min each · warm foot soak 10 min</td><td>Sleep</td></tr>
+    <tr><td>As needed</td><td><span class="pt">ST25</span> clockwise for constipation · <span class="pt">GB34</span> for cramps · <span class="pt">LI4</span> for aches</td><td>Common elder complaints</td></tr>
+  </table>
+  <h4>Lifestyle (each adds measurable healthy years)</h4>
+  <p>Protein at every meal (elders under-eat protein — muscle is life), 30 min walking or tai chi (balance!), strength 2×/week with bands, vision/hearing checks (falls &amp; dementia risk), medication review yearly, water by schedule not thirst (thirst fades), social contact daily — loneliness harms health like smoking, and vaccines (flu/pneumonia/shingles) per doctor.</p>
+</div>
+</details>
+
+<h3>6F · More common concerns — shoulder, postpartum core, bones &amp; cravings</h3>
+
+<details class="plan">
+<summary>🙆 Shoulder pain, frozen-shoulder stiffness &amp; rotator-cuff aches <span class="badge ev-mod">MODEST EVIDENCE · shoulder pain trials</span></summary>
+<div class="body">
+  <h4>Ask</h4>
+  <p>After a fall or heavy lift? (Trauma → medical check first.) Pain on lifting the arm overhead, reaching the back pocket, or sleeping on that side? Night pain? Numbness/tingling down the arm? Diabetes or thyroid disease (both raise frozen-shoulder risk)? Age over 40 with gradual stiffening is the classic frozen-shoulder story.</p>
+  <ul class="fl"><li>Cannot raise the arm at all after injury, obvious deformity, fever with a hot swollen joint, or numbness spreading down the arm → doctor urgently.</li></ul>
+  <h4>Points</h4>
+  <table><tr><th>Point</th><th>Find &amp; press</th><th>Time</th></tr>
+    <tr><td><span class="pt">GB21</span> area</td><td>Top of the shoulder, halfway from neck base to shoulder tip — pinch the muscle belly gently <span class="tag">not in pregnancy</span></td><td>1 min each</td></tr>
+    <tr><td><span class="pt">LI15</span></td><td>The hollow just below the outer knob of the collarbone/shoulder (front of the deltoid) — best found with the arm slightly raised</td><td>1–2 min each</td></tr>
+    <tr><td><span class="pt">TE14</span></td><td>The hollow just behind and below the outer shoulder knob — press while slowly raising and lowering the arm</td><td>1–2 min each</td></tr>
+    <tr><td><span class="pt">TE5</span></td><td>Back of forearm — the distal "neck-shoulder" point</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">GB34</span></td><td>Outer knee hollow — "master of muscle &amp; tendon", used distally for the shoulder channel</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">LI4</span></td><td>Hand — general pain and tension release</td><td>1 min each</td></tr>
+  </table>
+  <h4>Routine</h4>
+  <p>2×/day. Press TE14/LI15 <em>while slowly moving</em> the arm through its comfortable range — movement plus pressure is the key trick. Follow every session with 5 minutes of pendulum swings (lean forward, let the arm hang and circle gently).</p>
+  <h4>Lifestyle</h4>
+  <p>Don't immobilise a stiff shoulder for long — gentle daily range-of-motion beats rest (except in the first days after strain). Sleep with a pillow under the affected arm; adjust desk/chair so shoulders aren't shrugged; strengthen the back-of-shoulder muscles (rows with a band) once acute pain settles.</p>
+  <p><strong>Escalate:</strong> no improvement in 2–3 weeks, progressive loss of movement, or night pain that doesn't shift → physiotherapist/doctor; frozen shoulder often needs supervised rehab.</p>
+</div>
+</details>
+
+<details class="plan">
+<summary>🤱 Diastasis recti (postpartum tummy-gap) — support plan <span class="badge ev-trad">TRADITIONAL · exercise is the real treatment</span></summary>
+<div class="body">
+  <div class="callout c-note"><span class="ttl">Honest framing</span>Diastasis recti — the separation of the "six-pack" muscles after pregnancy — is closed by <strong>targeted deep-core rehabilitation</strong> (breathing work, transversus abdominis training, physio guidance), not by pressure points. No clinical trials test acupressure for this condition. What the points below can do is support digestion (bloating makes the gap look and feel worse), ease the low-back ache that rides along with it, and calm the tired postpartum nervous system.</div>
+  <h4>Ask</h4>
+  <p>How many weeks/months postpartum? Still bleeding? C-section (avoid all belly work until healed and doctor-cleared)? A visible dome-shaped bulge along the midline of the belly when sitting up or leaning back? Low-back pain? Constipation? Feeling of core weakness when lifting the baby?</p>
+  <ul class="fl"><li>A firm, painful, protruding lump in the midline (possible hernia), severe pain, or nausea with the bulge → doctor promptly.</li></ul>
+  <h4>Points (gentle, after medical clearance; not during pregnancy)</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">CV12</span></td><td>Very light clockwise circles — bloating and slow digestion</td><td>2 min</td></tr>
+    <tr><td><span class="pt">CV6</span></td><td>Light warming press — the traditional "core energy" point (skip if C-section wound not fully healed)</td><td>1–2 min</td></tr>
+    <tr><td><span class="pt">ST36</span> + <span class="pt">SP6</span></td><td>Recovery pair for energy, milk supply comfort and mood <span class="tag">SP6: fine after birth</span></td><td>2 min each</td></tr>
+    <tr><td><span class="pt">BL20</span> + <span class="pt">BL23</span></td><td>Ball or partner, mid-back and waist level — the postpartum back-ache pair</td><td>2 min</td></tr>
+    <tr><td><span class="pt">HT7</span></td><td>Sleep-deprivation and overwhelm</td><td>1 min each</td></tr>
+  </table>
+  <h4>The real core-rehab routine (do this daily — it does the closing)</h4>
+  <ul class="checklist">
+    <li><strong>360° breathing:</strong> lie knees bent, inhale so ribs and belly expand all around, exhale slowly while gently drawing the lower belly in — 10 breaths, 3×/day</li>
+    <li><strong>Heel slides &amp; bent-knee fall-outs</strong> with the exhale-draw-in — 8–10 each, once smooth</li>
+    <li><strong>Get up by log-rolling</strong> to the side and pushing up with the arms — protects the gap all day</li>
+    <li><strong>Avoid early:</strong> crunches, sit-ups, full planks, heavy front-carry lifting until a physio reassesses</li>
+    <li>Ask for a <strong>pelvic-health physiotherapist</strong> assessment — the evidence-based path — especially if the gap is &gt;2–3 finger-widths after 8 weeks</li>
+  </ul>
+</div>
+</details>
+
+<details class="plan">
+<summary>🦴 Osteoporosis / bone-thinning — comfort &amp; protection plan <span class="badge ev-risk">MEDICAL CARE LEADS</span> <span class="badge ev-trad">comfort only</span></summary>
+<div class="body">
+  <div class="callout c-warn"><span class="ttl">Pressure rules change with fragile bones</span>With diagnosed osteoporosis, <strong>use only light pressure (2–3/10), never deep or vigorous work on the spine, ribs, or hips</strong>, and no forceful twisting or joint pulling. Bone density is managed with DEXA screening, calcium/vitamin D, bone medicines and exercise — acupressure's role here is comfort, circulation, sleep and fall-confidence support only.</div>
+  <h4>Ask</h4>
+  <p>DEXA result / T-score? On bone medication or steroids long-term (steroids accelerate bone loss)? Height loss or new rounded upper back? Previous fractures? Pain where? Balance problems or falls? Calcium/vitamin D levels known?</p>
+  <ul class="fl"><li>Sudden severe pain in the mid-back, hip, or wrist after a minor bump or sneeze — suspect a fracture → medical care same day.</li></ul>
+  <h4>Points (light, seated sessions, 10 min)</h4>
+  <table><tr><th>Point</th><th>How</th><th>Time</th></tr>
+    <tr><td><span class="pt">KI3</span></td><td>Ankle hollow — the kidney channel "governs bone" traditionally; safe and gentle</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">ST36</span> + <span class="pt">SP6</span></td><td>Digestion and mineral absorption support</td><td>2 min each</td></tr>
+    <tr><td><span class="pt">GB34</span></td><td>Tendon/muscle comfort for the aches that ride with bone disease</td><td>1–2 min each</td></tr>
+    <tr><td><span class="pt">BL23</span></td><td>Waist level — <strong>lightest touch only</strong>, flat palm, no deep thumbs</td><td>1 min</td></tr>
+    <tr><td><span class="pt">GV20</span></td><td>Light tap for mood and alertness</td><td>30 s</td></tr>
+    <tr><td><span class="pt">HT7</span> + <span class="pt">KI1</span></td><td>Evening pair for sleep</td><td>1 min each</td></tr>
+  </table>
+  <h4>Lifestyle — these actually strengthen bone</h4>
+  <ul class="checklist">
+    <li><strong>Weight-bearing exercise</strong> most days (walking, stairs, dancing) + <strong>strength training 2×/week</strong> — bone responds to load</li>
+    <li><strong>Balance work daily</strong> (heel-to-toe walking, standing on one leg near a counter) — falls cause the fractures, not the osteoporosis itself</li>
+    <li><strong>Calcium-rich food</strong> (dairy, ragi, sesame, greens) + <strong>vitamin D</strong> (sunlight 15–20 min, supplement per blood test)</li>
+    <li><strong>Stop smoking, limit alcohol</strong> — both thin bone</li>
+    <li>Home safety: remove loose rugs, night lights, grab rails — and review medicines that cause dizziness with the doctor</li>
+    <li>DEXA per doctor's schedule; take prescribed bone medicine exactly as directed</li>
+  </ul>
+</div>
+</details>
+
+<details class="plan">
+<summary>🍫 Food-craving control — the 90-second craving protocol <span class="badge ev-low">PRELIMINARY · behaviour support</span></summary>
+<div class="body">
+  <div class="callout c-note"><span class="ttl">How this actually works</span>Cravings are driven by habit loops, blood-sugar swings, poor sleep, stress and restriction — points don't switch them off. What fingertip pressure reliably gives you is a <strong>90-second pause</strong>: cravings crest and fall within minutes, and a physical interrupt plus slow breathing lets the wave pass. Small ear-acupressure studies show modest appetite effects; treat this as a willpower assist, not a blocker.</div>
+  <h4>Ask</h4>
+  <p>What time do cravings hit? Which emotion precedes them (boredom, stress, tiredness)? Skipped meals? Sleeping under 7 h (a strong craving driver)? All-or-nothing dieting? Craving salt or sweet specifically?</p>
+  <h4>The 90-second protocol (at the moment a craving hits)</h4>
+  <ol class="steps">
+    <li><strong>Press <span class="pt">HT7</span></strong> (inner wrist hollow) firmly on both wrists — 30 s each, slow exhales</li>
+    <li><strong>Press ear Shenmen</strong> (triangular hollow of the ear) — 20 s each ear, light</li>
+    <li><strong>Press <span class="pt">LV3</span></strong> (top of foot between the toe bones) — 20 s each — for stress/frustration cravings</li>
+    <li><strong>Press <span class="pt">PC6</span></strong> — 20 s — if the craving feels like anxiety in the chest</li>
+    <li><strong>Drink a full glass of water</strong>, then wait 10 minutes before deciding. Thirst and boredom mimic hunger constantly.</li>
+  </ol>
+  <h4>Prevention routine (2×/day, 6 min)</h4>
+  <table><tr><th>Point</th><th>How</th><th>When</th></tr>
+    <tr><td><span class="pt">CV12</span></td><td>Light circles — trains meal-time awareness/satiety</td><td>Before meals</td></tr>
+    <tr><td><span class="pt">ST36</span> + <span class="pt">ST40</span></td><td>Metabolism and the sluggish "always hungry for snacks" pattern</td><td>Morning</td></tr>
+    <tr><td><span class="pt">SP6</span> + <span class="pt">SP9</span></td><td>Sweet craving with bloating/PMS pattern <span class="tag">not in pregnancy</span></td><td>Afternoon</td></tr>
+    <tr><td><span class="pt">KI1</span></td><td>Grounding — evening "kitchen-wandering" cravings</td><td>Evening</td></tr>
+    <tr><td>Ear "hunger" point</td><td>Light press on the tragus centre at craving peaks</td><td>As needed</td></tr>
+    <tr><td><span class="pt">HT7</span> + ear Shenmen</td><td>The night-TV snack ritual replacer</td><td>Evening</td></tr>
+  </table>
+  <h4>Lifestyle levers (each one measurably reduces cravings)</h4>
+  <ul class="checklist">
+    <li><strong>Protein + fibre at breakfast</strong> — the single best craving-preventer</li>
+    <li><strong>Sleep 7–8 h</strong> — one short night raises hunger hormones the next day</li>
+    <li>Don't keep the trigger food at home; make the swap one step harder</li>
+    <li>Never banish foods completely — scheduled treat meals prevent the binge cycle</li>
+    <li>Walk 10 minutes when a craving hits; movement outperforms willpower</li>
+    <li>Pair with the full <strong>Weight-loss support plan</strong> (6C) — this section is its craving module</li>
+  </ul>
+</div>
+</details>
+
+</section>
+
+<!-- ================= MODULE 7 ================= -->
+<section id="module7">
+<h2>Module 7 · Lifestyle — the part that does the heavy lifting</h2>
+<div class="card tint-green">
+  <p>Acupressure sessions are the 15 minutes; lifestyle is the other 23 hours 45. Every serious treatment plan in Module 6 points here. Choose <strong>two changes per month</strong>, not ten — habits beat enthusiasm.</p>
+  <div class="grid3">
+    <div>
+      <h4>🍜 Food</h4>
+      <ul class="checklist">
+        <li>Half the plate vegetables, protein at each meal, whole grains</li>
+        <li>Salt under 5 g/day (read labels — bread and sauces hide it)</li>
+        <li>Sweet drinks → water; fruit whole, not juiced</li>
+        <li>Eat slowly, stop at 80% full, no screens at meals</li>
+        <li>Warm cooked food when digestion is weak (traditional and practical)</li>
+      </ul>
+    </div>
+    <div>
+      <h4>🏃 Movement</h4>
+      <ul class="checklist">
+        <li>150 min/week anything brisk — walking counts fully</li>
+        <li>Walk 10 min after the biggest meal (glucose, digestion, mood)</li>
+        <li>Strength 2×/week (bands, stairs, squats to a chair)</li>
+        <li>Balance work for 60+: stand on one leg while brushing teeth</li>
+        <li>Break sitting every 45 min — 2 min of movement</li>
+      </ul>
+    </div>
+    <div>
+      <h4>😴 Sleep &amp; stress</h4>
+      <ul class="checklist">
+        <li>Fixed wake time, 7–9 h (kids 9–12 h)</li>
+        <li>Daylight within 1 h of waking; dim and screenless before bed</li>
+        <li>Caffeine ends 8 h before bed; alcohol steals deep sleep</li>
+        <li>Daily down-shift: 10 slow breaths ×3, or the Evening Wind-down from 6A</li>
+        <li>Connection is medicine: one real conversation daily</li>
+      </ul>
+    </div>
+  </div>
+  <h4>How acupressure plugs in</h4>
+  <table>
+    <tr><th>Habit stage</th><th>Where points help</th></tr>
+    <tr><td>Starting exercise (aches, low drive)</td><td>ST36 + CV6 before; GB34 + SP6 after</td></tr>
+    <tr><td>Quitting smoking/sugar (cravings, irritability)</td><td>LV3 + HT7 + ear Shenmen at craving peaks (90 s)</td></tr>
+    <tr><td>Fixing sleep</td><td>Evening Wind-down (6A) nightly for 3 weeks</td></tr>
+    <tr><td>Eating better (bloating, hunger swings)</td><td>CV12 before meals; ST36/ST40 daily</td></tr>
+    <tr><td>Staying consistent</td><td>The 1-minute Four Gates ritual — anchor it to an existing habit (after brushing teeth)</td></tr>
+  </table>
+</div>
+</section>
+
+<!-- ================= MODULE 8 ================= -->
+<section id="module8">
+<h2>Module 8 · The 30-Day Plan, Session Log &amp; Quick Charts</h2>
+
+<div class="card tint-blue">
+  <h3>8.1 Your first 30 days (one page to follow)</h3>
+  <table>
+    <tr><th>Days</th><th>Skill focus</th><th>Daily practice (10–15 min)</th><th>Goal</th></tr>
+    <tr><td>1–5</td><td>Locate the ⭐ core points on your own body</td><td>Find 5 new points/day using the atlas tables; press each 60 s; note the De Qi feeling</td><td>All 24 found</td></tr>
+    <tr><td>6–12</td><td>The daily base routine</td><td>Four Gates (2 min) + ST36 (2 min) + CV6 or CV12 (2 min) + KI1 (2 min), evening wind-down 2×</td><td>Feel the rhythm</td></tr>
+    <tr><td>13–20</td><td>First treatment plan</td><td>Pick your main complaint from 6A/6B; run its routine 2×/day; log every session</td><td>7 logged sessions</td></tr>
+    <tr><td>21–30</td><td>Family practice + habit lock-in</td><td>One partner session (interview → plan → 15 min), plus your own routine; add 1 lifestyle change from Module 7</td><td>Confidence + log review</td></tr>
+  </table>
+  <h3>8.2 Session log (copy into a notebook)</h3>
+  <table>
+    <tr><th>Date</th><th>Complaint (0–10 before)</th><th>Points used</th><th>Time spent</th><th>0–10 after · 1 h after</th><th>Notes</th></tr>
+    <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  </table>
+  <p class="progress">Review weekly: what improved? Which points seem to matter for <em>this</em> body? Adjust, and escalate to a doctor anything not moving in 2 weeks.</p>
+</div>
+
+<div class="card tint-amber">
+  <h3>8.3 Symptom → point quick chart</h3>
+  <table>
+    <tr><th>Symptom</th><th>First points</th><th>Add</th><th>Page</th></tr>
+    <tr><td>Headache</td><td>LI4, LV3, GB20</td><td>Yintang / GB14 by location</td><td>6A</td></tr>
+    <tr><td>Nausea</td><td>PC6</td><td>CV12, ST36</td><td>6A</td></tr>
+    <tr><td>Stomach pain</td><td>CV12, ST36</td><td>ST25, LI4</td><td>6A</td></tr>
+    <tr><td>Constipation</td><td>ST25 (clockwise)</td><td>BL25, ST36, SP6</td><td>6A</td></tr>
+    <tr><td>Can't sleep</td><td>HT7, Yintang, KI1</td><td>SP6, PC6, ear Shenmen</td><td>6A</td></tr>
+    <tr><td>Anxiety spike</td><td>LI4 + PC6 + long exhales</td><td>HT7</td><td>6A</td></tr>
+    <tr><td>Period cramps</td><td>SP6, LV3, CV6</td><td>SP9, HT7</td><td>6B</td></tr>
+    <tr><td>Neck/shoulder</td><td>GB20, TE5</td><td>GB21 area, LI4</td><td>6B</td></tr>
+    <tr><td>Low back</td><td>BL23, BL25</td><td>KI3, BL60, GB34</td><td>6B</td></tr>
+    <tr><td>Leg cramp</td><td>GB34, SP6</td><td>KI3, SP9</td><td>6B</td></tr>
+    <tr><td>Body ache / flu-y</td><td>Four Gates + ST36</td><td>GV14, TE5, SP6</td><td>6B</td></tr>
+    <tr><td>Cold/nose</td><td>LI20, LU7, GB20</td><td>GV14, TE5</td><td>6A</td></tr>
+    <tr><td>Fever comfort</td><td>GV14, LI11, TE5</td><td>ST44 (light)</td><td>6A</td></tr>
+    <tr><td>High-BP support</td><td>LV3, KI1, GB20</td><td>LI11, PC6, ear Shenmen</td><td>6C</td></tr>
+    <tr><td>Low energy/BP</td><td>CV6, ST36, GV20 tap</td><td>KI3, SP6</td><td>6C</td></tr>
+    <tr><td>Breathless/cough</td><td>CV17, LU7, BL13</td><td>ST40, PC6</td><td>6C</td></tr>
+    <tr><td>Cravings</td><td>HT7, LV3, ear Shenmen</td><td>CV12, ear hunger point</td><td>6C</td></tr>
+    <tr><td>Focus before study</td><td>GV20 tap, Yintang, HT7</td><td>Four Gates, scalp taps</td><td>6D</td></tr>
+    <tr><td>Shoulder pain</td><td>TE14, LI15, GB21 area</td><td>TE5, GB34, LI4</td><td>6F</td></tr>
+    <tr><td>Craving peak</td><td>HT7, ear Shenmen, LV3</td><td>PC6, KI1, water + 10 min</td><td>6F</td></tr>
+    <tr><td>Postpartum core / diastasis</td><td>CV12, CV6, ST36</td><td>BL23, HT7 + core-rehab breathing</td><td>6F</td></tr>
+    <tr><td>Osteoporosis comfort</td><td>KI3, ST36, GB34</td><td>BL23 (lightest), HT7, KI1</td><td>6F</td></tr>
+  </table>
+</div>
+
+<div class="card tint-red">
+  <h3>8.4 Emergency card — print me</h3>
+  <div class="callout c-warn"><span class="ttl">Call emergency services immediately for</span>
+    <ul class="fl">
+      <li>Chest pain/pressure · suspected stroke (FAST: Face, Arms, Speech, Time)</li>
+      <li>Breathlessness at rest, blue lips, wheeze not responding to inhaler</li>
+      <li>Seizure, unconsciousness, severe injury, heavy bleeding</li>
+      <li>BP ≥180/120 with symptoms · fever with stiff neck or purple rash · infant under 3 months with fever</li>
+      <li>Severe belly pain, blood in vomit/stool, no urine</li>
+    </ul>
+  </div>
+  <p>Acupressure's legitimate emergency role: <strong>none as treatment</strong>. At most, PC6 + calm breathing while <em>waiting for</em> the ambulance for nausea or panic — after calling for help.</p>
+</div>
+</section>
+
+<!-- ================= EVIDENCE ================= -->
+<section id="evidence">
+<h2>Module 9 · Evidence, verification &amp; sources</h2>
+<div class="card">
+  <p>Every claim style in this course is labelled, and the load-bearing factual claims were checked against the published literature before inclusion:</p>
+  <table>
+    <tr><th>Claim in this course</th><th>Status after verification</th><th>Reference</th></tr>
+    <tr><td>P6/Neiguan acupressure relieves nausea (incl. pregnancy and post-operative)</td><td>✅ Supported — multiple systematic reviews incl. Cochrane; wearable-P6 meta-analysis rated moderate certainty</td><td>Cochrane review CD003281 (wrist P6 stimulation for post-operative nausea/vomiting); Vickers 1996 review of 33 controlled trials; 2026 systematic review of wearable Neiguan stimulation</td></tr>
+    <tr><td>LI4, SP6, BL60, BL67, GB21, lower-abdomen and sacral points should be avoided in pregnancy</td><td>✅ Standard obstetric-acupuncture teaching; evidence shows they likely don't cause miscarriage, but avoidance remains the accepted safety practice before 37 weeks</td><td>"The safety of obstetric acupuncture: forbidden points revisited" (Acupuncture in Medicine / PMC4680134)</td></tr>
+    <tr><td>Acupuncture-style stimulation modestly lowers blood pressure as an adjunct; self-acupressure alone shows no reliable group effect</td><td>✅ Verified and stated conservatively in the BP plan</td><td>Frontiers in Medicine 2026 meta-analysis of RCTs (PMC13506824); N-of-1 trial series of acupressure in hypertension (PMC13526541); Eur J Cardiovasc Nurs auricular-therapy meta-analysis</td></tr>
+    <tr><td>No point therapy removes arterial plaque</td><td>✅ Stated as absolute; plaque management is medical (statins, stents, bypass)</td><td>Standard cardiology practice guidelines</td></tr>
+    <tr><td>Acupressure does not increase height; growth depends on genetics, nutrition, sleep, health</td><td>✅ Stated explicitly; points framed only as ritual support of real levers</td><td>Paediatric growth literature</td></tr>
+    <tr><td>Dysmenorrhea, pain, anxiety/sleep benefits</td><td>🟡 Generally positive trial literature, quality varies — labelled GOOD/MODEST</td><td>Multiple RCT meta-analyses on acupressure for primary dysmenorrhea and anxiety</td></tr>
+    <tr><td>Diabetes, CKD, immunity, memory claims</td><td>🟠 Small/early studies at best — labelled PRELIMINARY and "comfort/support only"</td><td>As labelled in each plan</td></tr>
+  </table>
+  <h3>How to keep verifying as you learn</h3>
+  <ul class="checklist">
+    <li>Search <strong>PubMed</strong> (pubmed.ncbi.nlm.nih.gov) for "acupressure + [condition]" and prefer systematic reviews/meta-analyses.</li>
+    <li>Check Cochrane Library summaries (cochrane.org) — plain-language, quality-rated.</li>
+    <li>WHO standard acupuncture point locations (WHO/WFCMS nomenclature) is the reference for point anatomy.</li>
+    <li>Be sceptical of any source promising cures for diabetes, CKD, blocked arteries, or height gain — that promise is the loudest red flag in all of traditional-medicine marketing.</li>
+  </ul>
+  <div class="callout c-trad"><span class="ttl">A final word on the tradition</span>Chinese medicine built a detailed, self-consistent map of the body over two millennia, and it gave the world the point system this course teaches. Modern research has confirmed some of its claims, softened others, and overturned the boldest ones. Learning acupressure well means holding both: respect for the map, honesty about the evidence, and safety rules that never bend.</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Disclaimer:</strong> This course is educational material for complementary self-care. It is not medical advice, diagnosis, or treatment. Always consult a qualified health professional about medical conditions, medicines, and before starting any new health routine — especially in pregnancy, childhood, chronic disease, or while on medication. In an emergency, contact local emergency services.</p>
+    <p>Learn Acupressure Step by Step · single-file course · point locations follow WHO standard nomenclature · evidence labels as of preparation date.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var KEY='acupressure-course-progress';
+  var boxes=document.querySelectorAll('input[data-lesson]');
+  var count=document.getElementById('progcount'), total=document.getElementById('progtotal');
+  var saved={};
+  try{saved=JSON.parse(localStorage.getItem(KEY)||'{}');}catch(e){saved={};}
+  boxes.forEach(function(b,i){
+    var id='lesson-'+i;
+    b.id=id;
+    if(saved[id]) b.checked=true;
+    b.addEventListener('change',function(){
+      saved[id]=b.checked;
+      try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(e){}
+      update();
+    });
+  });
+  function update(){
+    var n=0; boxes.forEach(function(b){if(b.checked)n++;});
+    if(count) count.textContent=n;
+    if(total) total.textContent=boxes.length;
+  }
+  update();
+})();
+</script>
+</body>
+</html>
